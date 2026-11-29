@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "source_id": "ooi-axial",
+  "checked_at": "2026-11-29T03:48:17.677013+00:00",
+  "status": "observed",
+  "timestamp_basis": "Filename parsed as UTC; source timezone not independently confirmed",
+  "directory_dates_checked": [
+    "2026-11-27",
+    "2026-11-28",
+    "2026-11-29"
+  ],
+  "directory_errors": [],
+  "recordings_listed": 17,
+  "new_recordings_since_prior_coverage": 0,
+  "baseline_recordings": 1,
+  "recording_intervals_seconds": {
+    "samples": 16,
+    "median": 10800.0,
+    "minimum": 10800.0,
+    "maximum": 10800.0,
+    "common": [
+      {
+        "seconds": 10800.0,
+        "count": 16
+      }
+    ]
+  },
+  "latest_nominal_recording_at": "2026-11-29T00:15:00+00:00",
+  "publication_delay_observations": 139,
+  "new_appearances": [],
+  "publication_delay_note": "Baseline files have unknown publication time. Delay bounds require prior successful coverage of that date; filename timezone remains an assumption.",
+  "environment": "github_actions",
+  "tested_commit": "48f6ed480027250e8b229f9c794509ea10513e49",
+  "run_url": "https://github.com/nikokoren/abyss/actions/runs/46221986002",
+  "imagery_published": false,
+  "rights_status": "not_assessed"
+}
