@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source_id": "ooi-axial",
-  "checked_at": "2026-11-30T03:31:34.368812+00:00",
+  "checked_at": "2026-11-30T15:42:38.595517+00:00",
   "status": "observed",
   "timestamp_basis": "Filename parsed as UTC; source timezone not independently confirmed",
   "directory_dates_checked": [
@@ -10,44 +10,89 @@
     "2026-11-30"
   ],
   "directory_errors": [],
-  "recordings_listed": 17,
-  "new_recordings_since_prior_coverage": 1,
-  "baseline_recordings": 1,
+  "recordings_listed": 21,
+  "new_recordings_since_prior_coverage": 4,
+  "baseline_recordings": 0,
   "recording_intervals_seconds": {
-    "samples": 16,
+    "samples": 20,
     "median": 10800.0,
     "minimum": 10800.0,
     "maximum": 10800.0,
     "common": [
       {
         "seconds": 10800.0,
-        "count": 16
+        "count": 20
       }
     ]
   },
-  "latest_nominal_recording_at": "2026-11-30T00:15:00+00:00",
-  "publication_delay_observations": 56,
+  "latest_nominal_recording_at": "2026-11-30T12:15:00+00:00",
+  "publication_delay_observations": 53,
   "new_appearances": [
     {
-      "url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2026/11/29/CAMHDA301-20261129T211500.mp4",
-      "recorded_at": "2026-11-29T21:15:00+00:00",
-      "first_seen_at": "2026-11-30T03:31:34.050578+00:00",
+      "url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2026/11/30/CAMHDA301-20261130T121500.mp4",
+      "recorded_at": "2026-11-30T12:15:00+00:00",
+      "first_seen_at": "2026-11-30T15:42:38.009209+00:00",
       "baseline": false,
       "appeared_between": [
-        "2026-11-29T21:49:38.517303+00:00",
-        "2026-11-30T03:31:34.050578+00:00"
+        "2026-11-30T03:31:33.118851+00:00",
+        "2026-11-30T15:42:38.009209+00:00"
       ],
       "nominal_publication_delay_bounds_seconds": [
-        2078.517303,
-        22594.050578
+        0,
+        12458.009209
       ],
-      "last_seen_at": "2026-11-30T03:31:34.050578+00:00"
+      "last_seen_at": "2026-11-30T15:42:38.009209+00:00"
+    },
+    {
+      "url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2026/11/30/CAMHDA301-20261130T091500.mp4",
+      "recorded_at": "2026-11-30T09:15:00+00:00",
+      "first_seen_at": "2026-11-30T15:42:38.009209+00:00",
+      "baseline": false,
+      "appeared_between": [
+        "2026-11-30T03:31:33.118851+00:00",
+        "2026-11-30T15:42:38.009209+00:00"
+      ],
+      "nominal_publication_delay_bounds_seconds": [
+        0,
+        23258.009209
+      ],
+      "last_seen_at": "2026-11-30T15:42:38.009209+00:00"
+    },
+    {
+      "url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2026/11/30/CAMHDA301-20261130T061500.mp4",
+      "recorded_at": "2026-11-30T06:15:00+00:00",
+      "first_seen_at": "2026-11-30T15:42:38.009209+00:00",
+      "baseline": false,
+      "appeared_between": [
+        "2026-11-30T03:31:33.118851+00:00",
+        "2026-11-30T15:42:38.009209+00:00"
+      ],
+      "nominal_publication_delay_bounds_seconds": [
+        0,
+        34058.009209
+      ],
+      "last_seen_at": "2026-11-30T15:42:38.009209+00:00"
+    },
+    {
+      "url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2026/11/30/CAMHDA301-20261130T031500.mp4",
+      "recorded_at": "2026-11-30T03:15:00+00:00",
+      "first_seen_at": "2026-11-30T15:42:38.009209+00:00",
+      "baseline": false,
+      "appeared_between": [
+        "2026-11-30T03:31:33.118851+00:00",
+        "2026-11-30T15:42:38.009209+00:00"
+      ],
+      "nominal_publication_delay_bounds_seconds": [
+        993.118851,
+        44858.009209
+      ],
+      "last_seen_at": "2026-11-30T15:42:38.009209+00:00"
     }
   ],
   "publication_delay_note": "Baseline files have unknown publication time. Delay bounds require prior successful coverage of that date; filename timezone remains an assumption.",
   "environment": "github_actions",
   "tested_commit": "48f6ed480027250e8b229f9c794509ea10513e49",
-  "run_url": "https://github.com/nikokoren/abyss/actions/runs/46347600057",
+  "run_url": "https://github.com/nikokoren/abyss/actions/runs/46453391789",
   "imagery_published": false,
   "rights_status": "not_assessed"
 }
