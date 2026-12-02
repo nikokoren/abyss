@@ -117,6 +117,14 @@ class SelectionCacheTests(unittest.TestCase):
                 guide_path.write_text(json.dumps(guide))
                 run_source(s, options)
                 self.assertEqual(select.call_count, 2)
+                # The processed ledger outlives the six-winner cache. An
+                # evicted winner must be sampled again when selected later.
+                saved_sessions = json.loads(sessions.read_text())
+                saved_sessions['sessions'] = [m for m in saved_sessions['sessions']
+                                               if m['original_url'] != record['url']]
+                sessions.write_text(json.dumps(saved_sessions))
+                run_source(s, options)
+                self.assertEqual(select.call_count, 3)
             latest = json.loads((Path(tmp) / 'public/sources/test-camera/latest.json').read_text())
             self.assertEqual(latest['framing']['status'], 'active')
             self.assertEqual(latest['framing']['framing_bonus'], .1)

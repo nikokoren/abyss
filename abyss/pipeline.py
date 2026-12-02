@@ -145,6 +145,12 @@ def run_source(source, args):
         same_profile = (state.get('preference_model_id') == requested_model_id
                         and state.get('render_profile') == render_profile)
         known = set(state.get('processed', [])) if same_profile else set()
+        if discovery:
+            # A processed URL is not reusable once its winner has left the
+            # bounded session cache. Revisit it when the time-spread window
+            # selects it again, rather than silently dropping that age slot.
+            cached = read_json(directory / 'sessions.json', {'sessions': []})['sessions']
+            known &= {m['original_url'] for m in cached if m.get('selection_context') == context}
         pending = [r for r in recordings if args.force or r['url'] not in known]
         if not pending:
             if discovery:
