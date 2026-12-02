@@ -93,7 +93,10 @@
       "depth_m": 1543,
       "depth_label": "~1,540 m",
       "depth_status": "preliminary",
-      "depth_evidence": "https://github.com/ooi-integration/asset-management/blob/c294b195630a9df5f1b90dac9e8ab1ef6f8effb1/deployment/RS03ASHS_Deploy.csv"
+      "depth_evidence": "https://github.com/ooi-integration/asset-management/blob/c294b195630a9df5f1b90dac9e8ab1ef6f8effb1/deployment/RS03ASHS_Deploy.csv",
+      "recording_window_hours": 48,
+      "search_mode": "coverage",
+      "framing_guide": "assets/axial-framing-v1.json"
     },
     {
       "id": "onc-observatories",

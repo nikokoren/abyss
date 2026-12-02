@@ -2,16 +2,19 @@
 
 ## Selection behavior
 
-The production `run` command samples the three newest eligible video recordings,
-including across UTC date boundaries. Six coarse moments per recording and up
-to six fine seeks give a maximum of 24 frames, under one shared **96 MiB** budget.
-Each recording has a ten-frame cap. Refinement visits each recording's strongest
-usable moment before spending another window on the same recording.
+The production Axial source spreads three eligible recordings across a **48-hour**
+window: the newest, a midpoint, and the oldest available within that age limit.
+It samples eight moments from 2% to 98% of each recording: 24 frames under one
+shared **96 MiB** budget. Whole-chimney reference similarity adds at most 0.18
+to ranking after the unchanged quality gate. See [wide-view selection](wide-view-selection.md).
+The default for sources without these opt-ins remains six coarse moments per
+recording and up to six fine seeks, with a ten-frame cap per recording.
 
 Each recording's best readable frame is published to the bounded session index
 (`sources/ID/sessions.json`, six recent winners). Current camera selection compares
-winners within the current three-recording window. Known sessions reuse their
-saved image and scores; changed model/search contexts require reevaluation. A
+winners within the selected recording set. Known sessions reuse their
+saved image and scores; changed model/search contexts or reference-guide contents
+require reevaluation. The 48-hour age limit is rechecked at final selection. A
 new, weaker clip can leave the existing camera winner unchanged. Capture and
 publication timestamps stay accurate. A failed session batch leaves the camera's
 previous latest metadata intact. Partial extraction remains visible in diagnostics;

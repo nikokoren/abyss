@@ -1,0 +1,62 @@
+{
+  "source_id": "ooi-axial",
+  "guide_id": "03390edec4908907d08db1d13aef4694310d2331b751969986b8276b3167cda0",
+  "recording_window_hours": 48,
+  "recordings": [
+    {
+      "url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2026/12/02/CAMHDA301-20261202T131500.mp4",
+      "recorded_at": "2026-12-02T13:15:00+00:00"
+    },
+    {
+      "url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2026/12/01/CAMHDA301-20261201T141500.mp4",
+      "recorded_at": "2026-12-01T14:15:00+00:00"
+    },
+    {
+      "url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2026/11/30/CAMHDA301-20261130T151500.mp4",
+      "recorded_at": "2026-11-30T15:15:00+00:00"
+    }
+  ],
+  "candidates_extracted": 24,
+  "video_bytes": 62184088,
+  "byte_budget": 100663296,
+  "complete": true,
+  "model_status": "active",
+  "framing_status": "active",
+  "chosen": {
+    "captured_at": "2026-11-30T15:21:25.492631+00:00",
+    "recorded_at": "2026-11-30T15:15:00+00:00",
+    "frame_seconds": 385.493,
+    "original_url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2026/11/30/CAMHDA301-20261130T151500.mp4",
+    "quality": {
+      "score": 0.778399,
+      "base_score": 0.778399,
+      "brightness": 0.25180568321078434,
+      "clipped": 0.0267578125,
+      "sharpness": 1,
+      "contrast": 0.8265019442266301,
+      "similarity": 0,
+      "fingerprint": "1110110010000000110011010000000111001101001000111011000110000011101110010000001100111100000100110011110000010001001111010000001100111101000000110011111100000111100111110000101110111101010010010001110101001100000111110000100010011111100001001001011110000100"
+    },
+    "selection_score": 0.7301839,
+    "framing": {
+      "guide_id": "03390edec4908907d08db1d13aef4694310d2331b751969986b8276b3167cda0",
+      "status": "active",
+      "error": null,
+      "base_selection_score": 0.5501839,
+      "framing_score": 1.0,
+      "framing_bonus": 0.18
+    }
+  },
+  "image_sha256": "850f6d89b602e37696017ea73c4df900860f9f78351b8a3338ad278702848a28",
+  "cache_restart_result": "unchanged",
+  "replay": {
+    "recordings": 26,
+    "changed_winners": 19,
+    "heldout_dates": "November 27\u201330, 2026 (not used as reference images)",
+    "heldout_recordings": 16,
+    "whole_chimney_positions_before": 1,
+    "whole_chimney_positions_after": 16,
+    "scope": "Within-clip replay over the eight surveyed positions; agent visual framing inspection, not owner preference evaluation or a general zoom benchmark."
+  },
+  "deployment": "Local end-to-end output; no synthetic fixtures or feedback submissions."
+}

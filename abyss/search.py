@@ -8,6 +8,7 @@ from .preferences import ImageEncoder, load_model, rank
 from .network import RangeVideo, TransferBudget
 from .video import extract_positions, probe
 from .stills import download_image
+from .framing import load_guide, favor_framing
 
 
 def search(source, recordings, directory, args, history=()):
@@ -20,14 +21,23 @@ def search(source, recordings, directory, args, history=()):
         raise ValueError('Invalid coarse/fine search limits')
     if args.interval < 1 or not 1 <= len(recordings) <= 12:
         raise ValueError('Invalid interval or recording count')
+    mode = getattr(args, 'search_mode', source.get('search_mode', 'ranked'))
+    if mode not in ('ranked', 'coverage'):
+        raise ValueError('Unknown search mode')
+    # Spend the same planned seek count on temporal coverage rather than
+    # revisiting high-scoring close-ups. This is an experiment, not a wide-shot detector.
+    extra = refinement_limit if mode == 'coverage' else 0
+    if mode == 'coverage':
+        refinement_limit = 0
     budget = TransferBudget(min(args.max_bytes, source.get('max_search_bytes', args.max_bytes)))
     sessions, candidates = [], []
     profile = source.get('scoring', {})
     model = load_model(getattr(args, 'preference_model', None))
+    guide = load_guide(source)
     encoder = getattr(args, 'preference_encoder', None)
     sink = getattr(args, 'review_sink', None)
     preference_error = None
-    if model and encoder is None:
+    if (model or guide) and encoder is None:
         try:
             encoder = ImageEncoder()
         except Exception as exc:
@@ -47,8 +57,11 @@ def search(source, recordings, directory, args, history=()):
                     preference_error = str(exc)[:500]
                     model, encoder, features = None, None, None
                     for previous in candidates:
-                        previous.update(rank(previous['quality'], None, None))
+                        previous.update(favor_framing(rank(previous['quality'], None, None),
+                                                     previous['quality'], None, guide,
+                                                     profile.get('min_score', .30)))
                 preference = rank(metrics, features, model)
+                preference = favor_framing(preference, metrics, features, guide, profile.get('min_score', .30))
                 candidate = {'recording': session['recording'], 'seconds': seconds,
                              'path': path, 'quality': metrics, 'stage': stage,
                              'session': session, **preference}
@@ -79,8 +92,13 @@ def search(source, recordings, directory, args, history=()):
                 session['url'] = url
                 duration, codec = probe(url)
                 session.update(duration=duration, codec=codec)
-                count = min(coarse, max(1, int(duration // args.interval)))
+                additional = extra // len(recordings) + (index < extra % len(recordings))
+                count = min(maximum, coarse + additional, max(1, int(duration // args.interval)))
                 positions = [duration * (i + .5) / count for i in range(count)]
+                if mode == 'coverage' and count > 1:
+                    # Include early/late camera poses that midpoint sampling
+                    # misses, without seeking onto the file's exact end.
+                    positions = [duration * (.02 + .96 * i / (count - 1)) for i in range(count)]
                 session['spacing'] = duration / count
                 session['coarse_requested'] = count
                 frames, details = extract_positions(url, directory, positions, duration=duration,
@@ -169,7 +187,10 @@ def search(source, recordings, directory, args, history=()):
     best = dict(selected) if selected else None
     if best:
         best['session_winners'] = winners
-    diagnostics = {'strategy': 'recent_snapshots' if all(r.get('media_type') == 'image' for r in recordings) else 'coarse_to_fine',
+    diagnostics = {'search_mode': mode, 'strategy': 'recent_snapshots' if all(r.get('media_type') == 'image' for r in recordings) else 'coarse_to_fine',
+                   'framing': {'guide_id': guide['guide_id'] if guide else None,
+                               'status': 'active' if guide and encoder else 'unavailable' if guide else 'disabled',
+                               'error': preference_error if guide else None},
                    'preference': {'model_id': model['model_id'] if model else None,
                                   'status': 'active' if model else 'quality_fallback', 'error': preference_error}, 'recordings_considered': len(recordings),
                    'candidates_extracted': len(candidates), 'coarse_extracted': sum(s['coarse_extracted'] for s in sessions),
@@ -182,7 +203,9 @@ def search(source, recordings, directory, args, history=()):
                    'elapsed_seconds': round(time.monotonic() - started, 3), 'recordings': reports,
                    'candidate_scores': [{'recording_url': c['recording']['url'], 'frame_seconds': c['seconds'],
                                          'stage': c['stage'], 'selection_score': c['selection_score'],
-                                         'preference_score': c['preference_score'], **c['quality']} for c in candidates]}
+                                         'preference_score': c['preference_score'],
+                                         **{k: c[k] for k in ('base_selection_score', 'framing_score', 'framing_bonus') if k in c},
+                                         **c['quality']} for c in candidates]}
     diagnostics['session_winners'] = [{'recording_url': c['recording']['url'], 'frame_seconds': c['seconds'],
         'quality_score': c['quality']['score'], 'selection_score': c['selection_score'],
         'accepted': c['quality']['score'] >= profile.get('min_score', .30)} for c in winners]

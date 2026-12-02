@@ -55,12 +55,15 @@ def directory_recordings(source, day):
     return sorted(records.values(), key=lambda r: r['recorded_at'], reverse=True)
 
 
-def discover_many(source, now=None, limit=3, *, min_spacing_seconds=0, exclude_urls=(), recorded_after=None):
+def discover_many(source, now=None, limit=3, *, min_spacing_seconds=0, exclude_urls=(), recorded_after=None,
+                  window_hours=None):
     """Newest eligible recordings, including across UTC date boundaries."""
     if not 1 <= limit <= 12:
         raise ValueError('Recording count must be 1..12')
     if not 0 <= min_spacing_seconds <= 86400:
         raise ValueError('Recording spacing must be 0..86400 seconds')
+    if window_hours is not None and min_spacing_seconds:
+        raise ValueError('Choose a recording window or minimum spacing, not both')
     excluded = set(exclude_urls)
     after = datetime.fromisoformat(recorded_after.replace('Z', '+00:00')) if recorded_after else None
     if after and after.tzinfo is None:
@@ -77,9 +80,29 @@ def discover_many(source, now=None, limit=3, *, min_spacing_seconds=0, exclude_u
     if source['adapter'] not in {'ooi_directory', 'ooi_image_directory'}:
         raise ValueError('No adapter for source')
     now = now or datetime.now(UTC)
+    if window_hours is not None:
+        if not 0 < window_hours <= 336:
+            raise ValueError('Recording window must be between 0 and 336 hours')
+        window_start = now - timedelta(hours=window_hours)
+        after = max(after, window_start) if after else window_start
     cutoff = (now - timedelta(minutes=source.get('completion_delay_minutes', 60))).isoformat()
     candidates, failures, directories_read = [], [], 0
     def spaced(records):
+        if window_hours is not None:
+            ordered = sorted({r['url']: r for r in records}.values(),
+                             key=lambda r: r['recorded_at'], reverse=True)
+            if len(ordered) <= limit or limit == 1:
+                return ordered[:limit]
+            # Keep the newest clip and cover the entire available age range.
+            # Missing/irregular captures must not collapse all slots into one burst.
+            newest = datetime.fromisoformat(ordered[0]['recorded_at'])
+            oldest = datetime.fromisoformat(ordered[-1]['recorded_at'])
+            chosen = [ordered[0]]
+            for i in range(1, limit):
+                target = newest + (oldest - newest) * i / (limit - 1)
+                choices = [r for r in ordered if r not in chosen]
+                chosen.append(min(choices, key=lambda r: abs((datetime.fromisoformat(r['recorded_at']) - target).total_seconds())))
+            return sorted(chosen, key=lambda r: r['recorded_at'], reverse=True)
         selected = []
         for record in sorted(records, key=lambda r: r['recorded_at'], reverse=True):
             stamp = datetime.fromisoformat(record['recorded_at'])
@@ -99,7 +122,7 @@ def discover_many(source, now=None, limit=3, *, min_spacing_seconds=0, exclude_u
             continue
         candidates.extend(r for r in recordings if r['recorded_at'] <= cutoff and r['url'] not in excluded
                           and (after is None or datetime.fromisoformat(r['recorded_at']) > after))
-        if len(spaced(candidates)) >= limit:
+        if window_hours is None and len(spaced(candidates)) >= limit:
             break
     if not candidates:
         if directories_read and (excluded or after):

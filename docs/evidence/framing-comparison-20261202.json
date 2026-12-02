@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-02",
+  "source_id": "ooi-axial",
+  "fixture": false,
+  "complete": true,
+  "recordings": [
+    {
+      "url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2026/12/02/CAMHDA301-20261202T121500.mp4",
+      "recorded_at": "2026-12-02T12:15:00+00:00"
+    },
+    {
+      "url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2026/12/02/CAMHDA301-20261202T120000.mp4",
+      "recorded_at": "2026-12-02T12:00:00+00:00"
+    },
+    {
+      "url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2026/12/02/CAMHDA301-20261202T114500.mp4",
+      "recorded_at": "2026-12-02T11:45:00+00:00"
+    }
+  ],
+  "production_model_git_commit": "0aa7e236495c3d5ad11bdd779b5f77bb83849a89",
+  "production_state_git_commit": "da2b32bc19d9c1087be2c7a431363380177ebb09",
+  "comparison_sha256": "202ce35224a0e405ba4aaffd286e8b93b00ef0e1b401c663263366edf16e57b1",
+  "strategies": {
+    "ranked": {
+      "preference": {
+        "model_id": "df11ad7262a55de40a494f67a77217f84a814484b2342dc4ce6a301f34295ee9",
+        "status": "active",
+        "error": null
+      },
+      "candidates_extracted": 24,
+      "coarse_extracted": 18,
+      "fine_extracted": 6,
+      "bytes_downloaded": 42763499,
+      "byte_budget": 100663296,
+      "search_complete": true,
+      "elapsed_seconds": 54.221,
+      "winner": {
+        "recording_url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2026/12/02/CAMHDA301-20261202T114500.mp4",
+        "frame_seconds": 374.12375000000003,
+        "selection_score": 0.634373,
+        "quality": {
+          "score": 0.902477,
+          "base_score": 0.902477,
+          "brightness": 0.4621196193321079,
+          "clipped": 0.0,
+          "sharpness": 1,
+          "contrast": 0.6486364504061649,
+          "similarity": 0.5625,
+          "fingerprint": "0001100110100100011010011110001101100010100110110111001011011000011000001101101001110100111010001011101011100110001100101100110100110010010011000111101011000110000010101111001010111010001110100001010100111100101101000011110001001100001111000111110000110110"
+        }
+      }
+    },
+    "coverage": {
+      "preference": {
+        "model_id": "df11ad7262a55de40a494f67a77217f84a814484b2342dc4ce6a301f34295ee9",
+        "status": "active",
+        "error": null
+      },
+      "candidates_extracted": 24,
+      "coarse_extracted": 24,
+      "fine_extracted": 0,
+      "bytes_downloaded": 51938539,
+      "byte_budget": 100663296,
+      "search_complete": true,
+      "elapsed_seconds": 55.764,
+      "winner": {
+        "recording_url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2026/12/02/CAMHDA301-20261202T114500.mp4",
+        "frame_seconds": 510.51858000000004,
+        "selection_score": 0.6298847,
+        "quality": {
+          "score": 0.898451,
+          "base_score": 0.898451,
+          "brightness": 0.4573920036764706,
+          "clipped": 0.0,
+          "sharpness": 1,
+          "contrast": 0.6481193586049341,
+          "similarity": 0.5703125,
+          "fingerprint": "0111000010100110011010001110011001100110010100110110011001001101011001001110110111110100111010011011001011000100101101101100110000110110010011010011101011000110001010100110001110111010001110001001110010111101100111001011110001011100101111000101110000100100"
+        }
+      }
+    }
+  },
+  "visual_review": {
+    "method": "agent inspection of all 48 attributed contact-sheet thumbnails",
+    "observations": [
+      "Both winners show dense close-up biological texture; neither shows a complete vent structure.",
+      "Coverage samples at about 18 seconds of the 12:15 UTC clip and 883 seconds of the 12:00 UTC clip reveal vent edges against surrounding dark water.",
+      "These context views have quality scores above the gate, but rank below the close-up winners.",
+      "Broader sampling alone did not deliver the requested wider framing."
+    ],
+    "training_labels_added": false,
+    "production_changed": false
+  }
+}

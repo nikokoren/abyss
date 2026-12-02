@@ -1,0 +1,164 @@
+{
+  "schema_version": 1,
+  "survey_dates": [
+    "2026-11-26",
+    "2026-11-27",
+    "2026-11-28",
+    "2026-11-29",
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02"
+  ],
+  "recordings_sampled": 26,
+  "frames_decoded": 208,
+  "complete": true,
+  "video_bytes": 602667580,
+  "video_budget": 671088640,
+  "initial_video_bytes": 536817119,
+  "resume_video_bytes": 65850461,
+  "model_id": "df11ad7262a55de40a494f67a77217f84a814484b2342dc4ce6a301f34295ee9",
+  "survey_sha256": "94dc1a4a2bba656133f5ef7e19975cdaa56283b48179615190b06192259bf1db",
+  "daily_archive_counts": [
+    {
+      "day": "2026-11-26",
+      "recordings_listed": 8
+    },
+    {
+      "day": "2026-11-27",
+      "recordings_listed": 8
+    },
+    {
+      "day": "2026-11-28",
+      "recordings_listed": 8
+    },
+    {
+      "day": "2026-11-29",
+      "recordings_listed": 8
+    },
+    {
+      "day": "2026-11-30",
+      "recordings_listed": 8
+    },
+    {
+      "day": "2026-12-01",
+      "recordings_listed": 92
+    },
+    {
+      "day": "2026-12-02",
+      "recordings_listed": 50
+    }
+  ],
+  "examples": [
+    {
+      "label": "Wide chimney cluster",
+      "recording_url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2026/11/30/CAMHDA301-20261130T031500.mp4",
+      "recorded_at": "2026-11-30T03:15:00+00:00",
+      "captured_at": "2026-11-30T03:19:23.236688+00:00",
+      "frame": {
+        "frame_seconds": 263.236688,
+        "preview": "16/02.jpg",
+        "quality": {
+          "score": 0.673384,
+          "base_score": 0.673384,
+          "brightness": 0.26283241421568626,
+          "clipped": 0.0,
+          "sharpness": 0.5684548974372219,
+          "contrast": 0.7059375390913587,
+          "similarity": 0.58203125,
+          "fingerprint": "0000001000010000110000100001110011001110001011001100111011001100110001101100110000000111111001100000010111100010100011001110001010001100011010011000110011101001100011001110000000011100111000010001110011100111010110001110000101011000111000000111000111000110"
+        },
+        "selection_score": 0.4477415,
+        "preference_score": 0.1719563,
+        "preference_weight": 0.45,
+        "manual_repeat_penalty": 0.0
+      }
+    },
+    {
+      "label": "Vent base and surrounding seafloor",
+      "recording_url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2026/11/30/CAMHDA301-20261130T091500.mp4",
+      "recorded_at": "2026-11-30T09:15:00+00:00",
+      "captured_at": "2026-11-30T09:27:33.058496+00:00",
+      "frame": {
+        "frame_seconds": 753.0584963857143,
+        "preview": "17/06.jpg",
+        "quality": {
+          "score": 0.835185,
+          "base_score": 0.835185,
+          "brightness": 0.31944594439338236,
+          "clipped": 0.0094970703125,
+          "sharpness": 1,
+          "contrast": 0.7710114830003023,
+          "similarity": 0.5859375,
+          "fingerprint": "1011011000010000101100111000000010100111100001000110011110010100111001111000110000100111100000010010111101000001000011110010000100011011111100010001101111110001100100101111100000000101010110000011010001111001000011000111011000010010001100010001100101110000"
+        },
+        "selection_score": 0.556508,
+        "preference_score": 0.2159027,
+        "preference_weight": 0.45,
+        "manual_repeat_penalty": 0.0
+      }
+    },
+    {
+      "label": "Dec 1: tighter chimney view",
+      "recording_url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2026/12/01/CAMHDA301-20261201T043000.mp4",
+      "recorded_at": "2026-12-01T04:30:00+00:00",
+      "captured_at": "2026-12-01T04:30:18.018000+00:00",
+      "frame": {
+        "frame_seconds": 18.018,
+        "preview": "20/00.jpg",
+        "quality": {
+          "score": 0.810437,
+          "base_score": 0.849187,
+          "brightness": 0.3728203507965686,
+          "clipped": 0.004833984375,
+          "sharpness": 1,
+          "contrast": 0.632097569260007,
+          "similarity": 0.8984375,
+          "fingerprint": "1110001110010000111000111001100011100011101100001100001110110000110001111111000011000111111100001100011011110000110001111011001010010110100110101000011000011010100001111011101110000111100110011000011110001001110001110011001110001111001100111000110100111010"
+        },
+        "selection_score": 0.553665,
+        "preference_score": 0.2398324,
+        "preference_weight": 0.45,
+        "manual_repeat_penalty": 0.0
+      }
+    },
+    {
+      "label": "Dec 2: close-up selected by ranking",
+      "recording_url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2026/12/02/CAMHDA301-20261202T053000.mp4",
+      "recorded_at": "2026-12-02T05:30:00+00:00",
+      "captured_at": "2026-12-02T05:40:35.778000+00:00",
+      "frame": {
+        "frame_seconds": 635.778,
+        "preview": "24/resume-05.jpg",
+        "quality": {
+          "score": 0.888167,
+          "base_score": 0.888167,
+          "brightness": 0.46221545649509804,
+          "clipped": 0.0,
+          "sharpness": 1,
+          "contrast": 0.6110757301755125,
+          "similarity": 0.5390625,
+          "fingerprint": "0101000110100110010110011110011001101010110001110110111010101011011011101111001011101100110100000110010011000001001011001100100010001100011010110101011010101001011001000100110100111001110100010011000110011011111100011101101011001011101110100111000100110101"
+        },
+        "selection_score": 0.6117875,
+        "preference_score": 0.2739904,
+        "preference_weight": 0.45,
+        "manual_repeat_penalty": 0.0
+      }
+    }
+  ],
+  "method": "Four staggered target times per date (two eligible on December 2), eight positions between 2% and 98% of each clip. All 208 thumbnails visually inspected. Missing positions retried after the initial transfer cap; initial failure evidence preserved.",
+  "observations": [
+    "Twenty sampled November 26\u201330 clips repeatedly show multi-view tours, chimney clusters and vent-base/seafloor views.",
+    "Six sampled December 1\u20132 clips predominantly hold tighter views; this is a sampled observation, not an exhaustive camera-program audit.",
+    "The cited wide November 30 examples pass the production quality gate.",
+    "Archive listing counts change from eight files per day through November 30 to 92 on December 1.",
+    "Production discovery with limit=3 and spacing=0 stops after three recent eligible recordings; at quarter-hour cadence this spans about 30 minutes rather than six hours."
+  ],
+  "limitations": [
+    "Stratified sampling is not an exhaustive week-long search; brief views between samples may be missed.",
+    "Camera-control logs were not examined; the cause and exact time of the apparent recording-program change are unknown.",
+    "Older wide views must retain their true capture timestamps and stale status; do not silently substitute them as fresh imagery."
+  ],
+  "training_labels_added": false,
+  "production_changed": false
+}

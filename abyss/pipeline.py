@@ -87,7 +87,12 @@ def publish_candidate(source, args, candidate, diagnostics, context):
                 'width': processed.width, 'height': processed.height, 'source_width': original_size[0],
                 'source_height': original_size[1], 'color_mode': processed.mode,
                 'method': args.method, 'quality': metrics,
-                'selection_reason': 'Best readable recent snapshot or video frame using quality, novelty and any active personal preference model',
+                'selection_reason': ('Readable frame from time-spread recordings, with a bounded whole-chimney reference preference'
+                                     if source.get('framing_guide') and diagnostics.get('framing', {}).get('status') == 'active'
+                                     else 'Best readable recent snapshot or video frame using quality, novelty and any active personal preference model'),
+                **({'framing': {**diagnostics.get('framing', {}),
+                                 **{k: candidate[k] for k in ('base_selection_score', 'framing_score', 'framing_bonus') if k in candidate}}}
+                   if source.get('framing_guide') else {}),
                 'diagnostics': diagnostics, 'fixture': bool(args.local_video)}
     metadata['selection_context'] = context
     if variants:
@@ -110,8 +115,10 @@ def run_source(source, args):
     try:
         is_snapshot = source['adapter'] == 'ooi_image_directory'
         count = source.get('images_per_search', 9) if is_snapshot else getattr(args, 'recordings', 3)
+        discovery = ({'window_hours': source['recording_window_hours']}
+                     if not is_snapshot and source.get('recording_window_hours') else {})
         recordings = ([{'url': 'local-fixture', 'recorded_at': args.recorded_at}] if args.local_video
-                      else discover_many(source, limit=count))
+                      else discover_many(source, limit=count, **discovery))
         preference = load_model(getattr(args, 'preference_model', None))
         requested_model_id = preference['model_id'] if preference else None
         profile = {
@@ -124,6 +131,12 @@ def run_source(source, args):
             'search': {key: getattr(args, key, None) for key in
                        ('candidates', 'coarse_candidates', 'refine_candidates', 'refine_windows', 'interval', 'max_bytes')},
         }
+        if discovery or source.get('search_mode') or source.get('framing_guide'):
+            from .framing import load_guide
+            guide = load_guide(source)
+            profile['video_selection'] = {'window_hours': discovery.get('window_hours'),
+                                          'search_mode': source.get('search_mode', 'ranked'),
+                                          'framing_guide': guide['guide_id'] if guide else None}
         if source.get('display_tone'):
             # Only opted-in sources re-render when the tone mapping changes.
             profile['display_tone'] = [source['display_tone'], TONE_REVISION]
@@ -134,6 +147,29 @@ def run_source(source, args):
         known = set(state.get('processed', [])) if same_profile else set()
         pending = [r for r in recordings if args.force or r['url'] not in known]
         if not pending:
+            if discovery:
+                # The time window can change even with no unseen URLs. Rechoose
+                # from valid cached winners instead of pinning an expired image.
+                oldest = datetime.now(timezone.utc) - timedelta(hours=discovery['window_hours'])
+                urls = {r['url'] for r in recordings}
+                cached = read_json(directory / 'sessions.json', {'sessions': []})['sessions']
+                pool = [m for m in cached if m['original_url'] in urls and
+                        m.get('selection_context') == context and m['quality']['score'] >= source.get('scoring', {}).get('min_score', .30)
+                        and m.get('captured_at') and datetime.fromisoformat(m['captured_at']) > oldest]
+                if not pool:
+                    state.update(failures=0, last_result='no current cached candidates; retained last good image')
+                    atomic_json(path, state)
+                    return 'rejected'
+                winner = max(pool, key=lambda m: (m['selection_score'], m.get('recorded_at') or ''))
+                previous = read_json(directory / 'latest.json', {})
+                if any(winner.get(k) != previous.get(k) for k in ('image_url', 'original_url', 'frame_seconds')):
+                    atomic_json(directory / 'latest.json', winner)
+                    state.update(failures=0, last_result='selected cached winner',
+                                 last_published_at=winner['published_at'])
+                    state['history'] = (state.get('history', []) + [winner['quality']['fingerprint']])[-24:]
+                    state.pop('retry_after', None)
+                    atomic_json(path, state)
+                    return 'published'
             state.update(failures=0, last_result='unchanged')
             state.pop('retry_after', None)
             atomic_json(path, state)
@@ -161,14 +197,26 @@ def run_source(source, args):
                     if not is_snapshot:
                         saved[metadata['original_url']] = metadata
             if not is_snapshot:
-                session_history = sorted(saved.values(), key=lambda m: m.get('recorded_at') or '', reverse=True)[:6]
+                ordered = sorted(saved.values(), key=lambda m: m.get('recorded_at') or '', reverse=True)
+                recent = {r['url'] for r in recordings}
+                if discovery:
+                    # Preserve the selected older tour before filling optional
+                    # history slots with newer, incompatible cached sessions.
+                    active = [m for m in ordered if m['original_url'] in recent and m.get('selection_context') == context]
+                    ordered = active + [m for m in ordered if m not in active]
+                session_history = sorted(ordered[:6], key=lambda m: m.get('recorded_at') or '', reverse=True)
                 atomic_json(directory / 'sessions.json', {'schema_version': 1, 'source_id': source['id'],
                             'updated_at': utcnow(), 'sessions': session_history})
-                recent = {r['url'] for r in recordings}
                 pool = [m for m in session_history if m['original_url'] in recent
                         and m.get('selection_context') == context and m['quality']['score'] >= minimum]
             else:
                 pool = fresh
+            if discovery:
+                # Recheck at selection time: a long extraction must not promote
+                # an expired cached frame as a new winner.
+                oldest = datetime.now(timezone.utc) - timedelta(hours=discovery['window_hours'])
+                pool = [m for m in pool if m.get('captured_at') and
+                        datetime.fromisoformat(m['captured_at']) > oldest]
             state.update(processed=processed_recordings, preference_model_id=diagnostics.get('preference', {}).get('model_id', requested_model_id),
                          render_profile=render_profile)
             if not pool:
