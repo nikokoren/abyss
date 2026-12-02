@@ -16,6 +16,7 @@ on:
       - abyss/stills.py
       - abyss/search.py
       - abyss/framing.py
+      - abyss/presentation.py
       - assets/axial-framing-v1.json
       - abyss/pipeline.py
       - abyss/imaging.py

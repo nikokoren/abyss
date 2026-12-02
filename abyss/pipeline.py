@@ -1,4 +1,5 @@
 import contextlib
+import copy
 import hashlib
 import json
 import logging
@@ -17,6 +18,7 @@ from .registry import eligible
 from .video import extract
 from .search import search
 from .preferences import load_model
+from .presentation import choose, presentation, remember
 
 log = logging.getLogger(__name__)
 
@@ -87,11 +89,11 @@ def publish_candidate(source, args, candidate, diagnostics, context):
                 'width': processed.width, 'height': processed.height, 'source_width': original_size[0],
                 'source_height': original_size[1], 'color_mode': processed.mode,
                 'method': args.method, 'quality': metrics,
-                'selection_reason': ('Readable frame from time-spread recordings, with a bounded whole-chimney reference preference'
+                'selection_reason': ('Readable context view from time-spread recordings, selected using scene diversity and capture age'
                                      if source.get('framing_guide') and diagnostics.get('framing', {}).get('status') == 'active'
                                      else 'Best readable recent snapshot or video frame using quality, novelty and any active personal preference model'),
                 **({'framing': {**diagnostics.get('framing', {}),
-                                 **{k: candidate[k] for k in ('base_selection_score', 'framing_score', 'framing_bonus') if k in candidate}}}
+                                 **{k: candidate[k] for k in ('base_selection_score', 'framing_score', 'framing_bonus', 'scene_id') if k in candidate}}}
                    if source.get('framing_guide') else {}),
                 'diagnostics': diagnostics, 'fixture': bool(args.local_video)}
     metadata['selection_context'] = context
@@ -136,7 +138,9 @@ def run_source(source, args):
             guide = load_guide(source)
             profile['video_selection'] = {'window_hours': discovery.get('window_hours'),
                                           'search_mode': source.get('search_mode', 'ranked'),
-                                          'framing_guide': guide['guide_id'] if guide else None}
+                                          'framing_guide': guide['guide_id'] if guide else None,
+                                          'scene_diversity': bool(source.get('scene_diversity')),
+                                          'scene_history_limit': source.get('scene_history_limit', 6)}
         if source.get('display_tone'):
             # Only opted-in sources re-render when the tone mapping changes.
             profile['display_tone'] = [source['display_tone'], TONE_REVISION]
@@ -166,22 +170,29 @@ def run_source(source, args):
                     state.update(failures=0, last_result='no current cached candidates; retained last good image')
                     atomic_json(path, state)
                     return 'rejected'
-                winner = max(pool, key=lambda m: (m['selection_score'], m.get('recorded_at') or ''))
+                winner = dict(choose(pool, source, state.get('scene_history', []), datetime.now(timezone.utc)))
+                if source.get('scene_diversity'):
+                    winner['presentation'] = presentation(winner, source, state.get('scene_history', []), datetime.now(timezone.utc))
                 previous = read_json(directory / 'latest.json', {})
                 if any(winner.get(k) != previous.get(k) for k in ('image_url', 'original_url', 'frame_seconds')):
                     atomic_json(directory / 'latest.json', winner)
                     state.update(failures=0, last_result='selected cached winner',
                                  last_published_at=winner['published_at'])
                     state['history'] = (state.get('history', []) + [winner['quality']['fingerprint']])[-24:]
+                    remember(state, winner, source, datetime.now(timezone.utc))
                     state.pop('retry_after', None)
                     atomic_json(path, state)
                     return 'published'
+                remember(state, winner, source, datetime.now(timezone.utc))
             state.update(failures=0, last_result='unchanged')
             state.pop('retry_after', None)
             atomic_json(path, state)
             return 'unchanged'
         with tempfile.TemporaryDirectory(prefix='abyss-') as temporary:
-            best, diagnostics, completed = search(source, pending, temporary, args, state.get('history', []))
+            search_args = copy.copy(args)
+            search_args.scene_history = state.get('scene_history', [])
+            search_args.selection_now = now
+            best, diagnostics, completed = search(source, pending, temporary, search_args, state.get('history', []))
             state['diagnostics'] = diagnostics
             context = {'model_id': diagnostics.get('preference', {}).get('model_id', requested_model_id),
                        'profile': render_profile}
@@ -193,7 +204,9 @@ def run_source(source, args):
             processed_recordings = list(dict.fromkeys(state.get('processed', []) + completed))[-256:]
             minimum = source.get('scoring', {}).get('min_score', .30)
             index = read_json(directory / 'sessions.json', {'sessions': []})
-            saved = {m['original_url']: m for m in index['sessions']}
+            def cache_key(m):
+                return (m['original_url'], m.get('framing', {}).get('scene_id')) if source.get('scene_diversity') else m['original_url']
+            saved = {cache_key(m): m for m in index['sessions']}
             candidates_to_publish = [best] if is_snapshot else best.get('session_winners', [best])
             fresh = []
             for candidate in candidates_to_publish:
@@ -201,7 +214,7 @@ def run_source(source, args):
                     metadata = publish_candidate(source, args, candidate, diagnostics, context)
                     fresh.append(metadata)
                     if not is_snapshot:
-                        saved[metadata['original_url']] = metadata
+                        saved[cache_key(metadata)] = metadata
             if not is_snapshot:
                 ordered = sorted(saved.values(), key=lambda m: m.get('recorded_at') or '', reverse=True)
                 recent = {r['url'] for r in recordings}
@@ -210,7 +223,7 @@ def run_source(source, args):
                     # history slots with newer, incompatible cached sessions.
                     active = [m for m in ordered if m['original_url'] in recent and m.get('selection_context') == context]
                     ordered = active + [m for m in ordered if m not in active]
-                session_history = sorted(ordered[:6], key=lambda m: m.get('recorded_at') or '', reverse=True)
+                session_history = sorted(ordered[:source.get('scene_history_limit', 6)], key=lambda m: m.get('recorded_at') or '', reverse=True)
                 atomic_json(directory / 'sessions.json', {'schema_version': 1, 'source_id': source['id'],
                             'updated_at': utcnow(), 'sessions': session_history})
                 pool = [m for m in session_history if m['original_url'] in recent
@@ -229,7 +242,9 @@ def run_source(source, args):
                 state['last_result'] = 'no acceptable candidates; retained last good image'
                 atomic_json(path, state)
                 return 'rejected'
-            selected = max(pool, key=lambda m: (m['selection_score'], m.get('recorded_at') or ''))
+            selected = dict(choose(pool, source, state.get('scene_history', []), datetime.now(timezone.utc)))
+            if source.get('scene_diversity'):
+                selected['presentation'] = presentation(selected, source, state.get('scene_history', []), datetime.now(timezone.utc))
             previous = read_json(directory / 'latest.json', {})
             unchanged = (not args.force and selected.get('image_url') == previous.get('image_url')
                          and selected.get('original_url') == previous.get('original_url')
@@ -239,6 +254,7 @@ def run_source(source, args):
             atomic_json(directory / 'latest.json', selected)
             if not unchanged:
                 state['history'] = (state.get('history', []) + [selected['quality']['fingerprint']])[-24:]
+            remember(state, selected, source, datetime.now(timezone.utc))
             state['last_published_at'] = selected['published_at']
             state['last_result'] = 'new session winners saved; current winner unchanged' if unchanged else 'published'
             atomic_json(path, state)

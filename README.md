@@ -119,9 +119,11 @@ Source credit and the title bar stay visible in either mode.
 
 Axial video selection spreads three recordings across the last 48 hours and
 samples eight moments per recording, including early and late camera poses.
-A bounded, source-specific reference preference favors whole chimney views
-over close-up texture, while preserving the quality gate, true capture times
-and the shared 96 MiB budget. Other sources retain their existing selection.
+Source-specific references recognize chimney overviews, vent bases and
+plume/seafloor context. Selection favors a different scene from recent updates
+and gives comparable fresher views an advantage, while preserving the quality
+gate, true capture times and shared 96 MiB budget. Other sources retain their
+existing selection.
 Each recording's winner is saved; current selection compares recent session
 winners and reuses compatible cached scores. The maximum is 24 frames per search.
 [Retention, session selection and fresh evaluation](docs/retention-and-sessions.md)

@@ -5,16 +5,22 @@
 The production Axial source spreads three eligible recordings across a **48-hour**
 window: the newest, a midpoint, and the oldest available within that age limit.
 It samples eight moments from 2% to 98% of each recording: 24 frames under one
-shared **96 MiB** budget. Whole-chimney reference similarity adds at most 0.18
-to ranking after the unchanged quality gate. See [wide-view selection](wide-view-selection.md).
+shared **96 MiB** budget. Context-family reference similarity adds at most 0.18
+to intrinsic ranking after the unchanged quality gate. Final presentation
+ranking avoids the last two scene types and favors comparable fresher images.
+See [wide-view selection](wide-view-selection.md).
 The default for sources without these opt-ins remains six coarse moments per
 recording and up to six fine seeks, with a ten-frame cap per recording.
 
-Each recording's best readable frame is published to the bounded session index
-(`sources/ID/sessions.json`, six recent winners). Current camera selection compares
+Each recording's readable context-family winners are saved for Axial, so final
+selection does not lose alternatives before applying scene history. Its bounded
+index (`sources/ID/sessions.json`) holds up to 12 images; other sources keep
+their existing six-winner limit. Current camera selection compares
 winners within the selected recording set. Known sessions reuse their
 saved image and scores; changed model/search contexts or reference-guide contents
-require reevaluation. The 48-hour age limit is rechecked at final selection. A
+require reevaluation. Cached intrinsic scores are reused, while scene repetition
+and capture age are re-evaluated at presentation time. The 48-hour age limit is
+rechecked at final selection. A
 new, weaker clip can leave the existing camera winner unchanged. Capture and
 publication timestamps stay accurate. A failed session batch leaves the camera's
 previous latest metadata intact. Partial extraction remains visible in diagnostics;

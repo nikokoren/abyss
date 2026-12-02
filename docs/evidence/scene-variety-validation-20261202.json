@@ -1,0 +1,276 @@
+{
+  "schema_version": 1,
+  "planned_checkpoints": 12,
+  "executed_checkpoints": 12,
+  "owner_model_unchanged": true,
+  "guide_id": "dbdf73c17a9334dc2d5de767b11259dcb64f3cd98c1150d95fb46160d30c8ce6",
+  "model_id": "df11ad7262a55de40a494f67a77217f84a814484b2342dc4ce6a301f34295ee9",
+  "scene_counts": {
+    "vent_base": 4,
+    "chimney_overview": 4,
+    "plume_seafloor": 4
+  },
+  "scene_changes_between_updates": 11,
+  "possible_transitions": 11,
+  "unique_frames": 12,
+  "capture_age_hours": {
+    "minimum": 2.9241504177777777,
+    "mean": 22.312874646157404,
+    "median": 23.958072414166665,
+    "maximum": 45.84081708444444
+  },
+  "previous_mean_age_hours": 27.625307931921295,
+  "initial_searches_complete": 11,
+  "initial_candidate_count": 287,
+  "recovered_candidates": 1,
+  "initial_video_bytes": 809589841,
+  "retry_video_bytes": 3079599,
+  "visual_review": {
+    "conclusion": "The selector now changes among chimney overviews, vent bases and plume/seafloor contexts. All 12 outputs are readable context views, with no adjacent repeated scene type and no exact frame repeats. Average capture age improves from 27.6 to 22.3 hours. Late December 2 outputs still use approximately 45\u201346-hour-old tours; their original capture times and the 48-hour limit remain truthful.",
+    "method": "Agent visual review of all 12 unfiltered output thumbnails and their before/after comparison. Scene labels were checked against the images; score values alone were not treated as a quality evaluation.",
+    "context_counts": {
+      "vent_base": 4,
+      "chimney_overview": 4,
+      "plume_seafloor": 4
+    },
+    "scene_transitions": 11,
+    "exact_frame_repeats": 0,
+    "limits": [
+      "Three recurring view families at one station, not twelve different physical vent sites.",
+      "Retrospective test with the current owner model and curated scene references; not a prospective guarantee.",
+      "One initial checkpoint received an HTTP 503 on a candidate fetch. A separate bounded retry recovered it and confirmed that the chosen output would not change.",
+      "Wide context may be older than newer close-ups; no new selection exceeds 48 hours."
+    ]
+  },
+  "raw_demo_sha256": "23101e6d3c6556e5e63eba1873ec6d2d1660483d36eb0f0081bb5be6c81b7326",
+  "history_and_time_limits_verified": true,
+  "raw_complete_flag_note": "False preserves the original one partial search. All 12 planned outputs were produced and the missing candidate was separately recovered; no failure evidence was overwritten.",
+  "checkpoints": [
+    {
+      "as_of": "2026-11-30T00:23:00+00:00",
+      "captured_at": "2026-11-29T21:23:28.583504+00:00",
+      "scene_id": "vent_base",
+      "age_hours": 2.9920601377777776,
+      "quality": 0.857513,
+      "presentation": {
+        "score": 0.7641432413796296,
+        "scene_id": "vent_base",
+        "scene_penalty": 0,
+        "age_penalty": 0.00623345862037037,
+        "age_hours": 2.9920601377777776
+      },
+      "original_url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2026/11/29/CAMHDA301-20261129T211500.mp4",
+      "frame_seconds": 508.584,
+      "search_complete": true
+    },
+    {
+      "as_of": "2026-11-30T06:23:00+00:00",
+      "captured_at": "2026-11-30T03:21:25.910096+00:00",
+      "scene_id": "chimney_overview",
+      "age_hours": 3.0261360844444445,
+      "quality": 0.791379,
+      "presentation": {
+        "score": 0.7285309498240741,
+        "scene_id": "chimney_overview",
+        "scene_penalty": 0,
+        "age_penalty": 0.006304450175925926,
+        "age_hours": 3.0261360844444445
+      },
+      "original_url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2026/11/30/CAMHDA301-20261130T031500.mp4",
+      "frame_seconds": 385.91,
+      "search_complete": true
+    },
+    {
+      "as_of": "2026-11-30T12:23:00+00:00",
+      "captured_at": "2026-11-30T09:27:33.058496+00:00",
+      "scene_id": "plume_seafloor",
+      "age_hours": 2.9241504177777777,
+      "quality": 0.835185,
+      "presentation": {
+        "score": 0.7151852199629629,
+        "scene_id": "plume_seafloor",
+        "scene_penalty": 0,
+        "age_penalty": 0.006091980037037037,
+        "age_hours": 2.9241504177777777
+      },
+      "original_url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2026/11/30/CAMHDA301-20261130T091500.mp4",
+      "frame_seconds": 753.058,
+      "search_complete": true
+    },
+    {
+      "as_of": "2026-11-30T18:23:00+00:00",
+      "captured_at": "2026-11-30T15:23:28.033336+00:00",
+      "scene_id": "vent_base",
+      "age_hours": 2.992212962222222,
+      "quality": 0.844106,
+      "presentation": {
+        "score": 0.7524287229953703,
+        "scene_id": "vent_base",
+        "scene_penalty": 0,
+        "age_penalty": 0.006233777004629629,
+        "age_hours": 2.992212962222222
+      },
+      "original_url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2026/11/30/CAMHDA301-20261130T151500.mp4",
+      "frame_seconds": 508.033,
+      "search_complete": false
+    },
+    {
+      "as_of": "2026-12-01T00:23:00+00:00",
+      "captured_at": "2026-11-30T21:19:22.942108+00:00",
+      "scene_id": "chimney_overview",
+      "age_hours": 3.060293858888889,
+      "quality": 0.828443,
+      "presentation": {
+        "score": 0.7544341877939814,
+        "scene_id": "chimney_overview",
+        "scene_penalty": 0,
+        "age_penalty": 0.006375612206018519,
+        "age_hours": 3.060293858888889
+      },
+      "original_url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2026/11/30/CAMHDA301-20261130T211500.mp4",
+      "frame_seconds": 262.942,
+      "search_complete": true
+    },
+    {
+      "as_of": "2026-12-01T06:23:00+00:00",
+      "captured_at": "2026-11-30T06:27:33.902196+00:00",
+      "scene_id": "plume_seafloor",
+      "age_hours": 23.923916056666666,
+      "quality": 0.806198,
+      "presentation": {
+        "score": 0.6583409082152778,
+        "scene_id": "plume_seafloor",
+        "scene_penalty": 0,
+        "age_penalty": 0.04984149178472222,
+        "age_hours": 23.923916056666666
+      },
+      "original_url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2026/11/30/CAMHDA301-20261130T061500.mp4",
+      "frame_seconds": 753.902,
+      "search_complete": true
+    },
+    {
+      "as_of": "2026-12-01T12:23:00+00:00",
+      "captured_at": "2026-11-30T12:23:27.976422+00:00",
+      "scene_id": "vent_base",
+      "age_hours": 23.992228771666664,
+      "quality": 0.842476,
+      "presentation": {
+        "score": 0.7110916900590278,
+        "scene_id": "vent_base",
+        "scene_penalty": 0,
+        "age_penalty": 0.04998380994097222,
+        "age_hours": 23.992228771666664
+      },
+      "original_url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2026/11/30/CAMHDA301-20261130T121500.mp4",
+      "frame_seconds": 507.976,
+      "search_complete": true
+    },
+    {
+      "as_of": "2026-12-01T18:23:00+00:00",
+      "captured_at": "2026-11-30T18:19:22.932289+00:00",
+      "scene_id": "chimney_overview",
+      "age_hours": 24.060296586388887,
+      "quality": 0.836981,
+      "presentation": {
+        "score": 0.7090702821116899,
+        "scene_id": "chimney_overview",
+        "scene_penalty": 0,
+        "age_penalty": 0.05012561788831019,
+        "age_hours": 24.060296586388887
+      },
+      "original_url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2026/11/30/CAMHDA301-20261130T181500.mp4",
+      "frame_seconds": 262.932,
+      "search_complete": true
+    },
+    {
+      "as_of": "2026-12-02T00:23:00+00:00",
+      "captured_at": "2026-11-30T03:27:33.930320+00:00",
+      "scene_id": "plume_seafloor",
+      "age_hours": 44.92390824444444,
+      "quality": 0.805978,
+      "presentation": {
+        "score": 0.5807148244907407,
+        "scene_id": "plume_seafloor",
+        "scene_penalty": 0,
+        "age_penalty": 0.09359147550925925,
+        "age_hours": 44.92390824444444
+      },
+      "original_url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2026/11/30/CAMHDA301-20261130T031500.mp4",
+      "frame_seconds": 753.93,
+      "search_complete": true
+    },
+    {
+      "as_of": "2026-12-02T06:23:00+00:00",
+      "captured_at": "2026-11-30T09:23:27.995392+00:00",
+      "scene_id": "vent_base",
+      "age_hours": 44.99222350222222,
+      "quality": 0.8523,
+      "presentation": {
+        "score": 0.662344901037037,
+        "scene_id": "vent_base",
+        "scene_penalty": 0,
+        "age_penalty": 0.09373379896296297,
+        "age_hours": 44.99222350222222
+      },
+      "original_url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2026/11/30/CAMHDA301-20261130T091500.mp4",
+      "frame_seconds": 507.995,
+      "search_complete": true
+    },
+    {
+      "as_of": "2026-12-02T12:23:00+00:00",
+      "captured_at": "2026-11-30T15:21:25.492631+00:00",
+      "scene_id": "chimney_overview",
+      "age_hours": 45.02625204694444,
+      "quality": 0.778399,
+      "presentation": {
+        "score": 0.6363792082355324,
+        "scene_id": "chimney_overview",
+        "scene_penalty": 0,
+        "age_penalty": 0.0938046917644676,
+        "age_hours": 45.02625204694444
+      },
+      "original_url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2026/11/30/CAMHDA301-20261130T151500.mp4",
+      "frame_seconds": 385.493,
+      "search_complete": true
+    },
+    {
+      "as_of": "2026-12-02T16:18:00+00:00",
+      "captured_at": "2026-11-30T18:27:33.058496+00:00",
+      "scene_id": "plume_seafloor",
+      "age_hours": 45.84081708444444,
+      "quality": 0.808044,
+      "presentation": {
+        "score": 0.6034778977407408,
+        "scene_id": "plume_seafloor",
+        "scene_penalty": 0,
+        "age_penalty": 0.09550170225925925,
+        "age_hours": 45.84081708444444
+      },
+      "original_url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2026/11/30/CAMHDA301-20261130T181500.mp4",
+      "frame_seconds": 753.058,
+      "search_complete": true
+    }
+  ],
+  "deployment_changed": false,
+  "retention_validation": {
+    "schema_version": 1,
+    "budget_bytes": 671088640,
+    "before_bytes": 411479127,
+    "after_bytes": 67820509,
+    "deleted_files": 170,
+    "deleted_bytes": 343642168,
+    "protected_image_files": 24,
+    "observation_pages": 70,
+    "versions_per_camera": 2,
+    "previews_per_camera": 12,
+    "budget_satisfied": true
+  },
+  "regression_tests_passed": 138,
+  "validated_source_hashes": {
+    "abyss/framing.py": "1d03398f1ee0a264bf9cf79319401901bd9d717619c3be0c5ae7c6220a5e32fb",
+    "abyss/presentation.py": "7bddf74c09eb87476c5c30a05269fc2178faa1561a0d45abc4bf52bbeec93cda",
+    "abyss/pipeline.py": "f31a7944efc2e618701081c9454ac26f2058162613cbb4fe24ecec1f9673d27a",
+    "abyss/search.py": "07b2d8d65d43788082d35f27ff21245fa176320751d582dbb45b5f566b3cb2df",
+    "sources.json": "a5cb883546561e10e1d5ae984a4495938ee13d436a8a0d83e086c90d0738ee95"
+  }
+}

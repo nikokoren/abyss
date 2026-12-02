@@ -40,8 +40,9 @@ not confuse a cache block with end-of-file.
 
 FFmpeg seeks before decoding and limits threads/candidate count. Production
 Axial search compares three recordings spread across a bounded 48-hour window,
-with eight samples per recording and a source-specific, bounded whole-chimney
-reference preference. Unconfigured video sources use six coarse samples each,
+with eight samples per recording and bounded context-family reference scoring.
+It retains alternative scene winners and re-ranks them using recent scene
+history and capture age. Unconfigured video sources use six coarse samples each,
 then six total fine samples, offering refinement to each recording first. Each recording has a
 ten-frame cap, coarse density defaults to a 60-second minimum interval, each
 subprocess times out after 60 seconds, and recordings are limited to 24 hours.

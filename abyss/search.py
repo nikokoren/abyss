@@ -1,6 +1,7 @@
 """Coarse-to-fine ranking across a bounded set of recent recordings."""
 import contextlib
 import time
+from datetime import datetime, timezone
 from pathlib import Path
 from PIL import Image
 from .imaging import quality
@@ -9,6 +10,7 @@ from .network import RangeVideo, TransferBudget
 from .video import extract_positions, probe
 from .stills import download_image
 from .framing import load_guide, favor_framing
+from .presentation import choose, presentation
 
 
 def search(source, recordings, directory, args, history=()):
@@ -32,6 +34,10 @@ def search(source, recordings, directory, args, history=()):
     budget = TransferBudget(min(args.max_bytes, source.get('max_search_bytes', args.max_bytes)))
     sessions, candidates = [], []
     profile = source.get('scoring', {})
+    scene_history = getattr(args, 'scene_history', [])
+    selection_now = datetime.fromisoformat(args.selection_now) if getattr(args, 'selection_now', None) else datetime.now(timezone.utc)
+    def utility(candidate):
+        return presentation(candidate, source, scene_history, selection_now)['score']
     model = load_model(getattr(args, 'preference_model', None))
     guide = load_guide(source)
     encoder = getattr(args, 'preference_encoder', None)
@@ -111,14 +117,14 @@ def search(source, recordings, directory, args, history=()):
 
         # Only refine promising, technically usable moments. Deduplicate offsets
         # within a recording and honor both total and per-recording candidate caps.
-        promising = sorted(candidates, key=lambda c: c['selection_score'], reverse=True)
+        promising = sorted(candidates, key=utility, reverse=True)
         # Refine each recording's strongest moment before revisiting one session.
         leaders = []
         for session in sessions:
             leader = next((c for c in promising if c['session'] is session), None)
             if leader:
                 leaders.append(leader)
-        promising = sorted(leaders, key=lambda c: c['selection_score'], reverse=True) + [
+        promising = sorted(leaders, key=utility, reverse=True) + [
             c for c in promising if not any(c is leader for leader in leaders)]
         chosen, used = [], 0
         for candidate in promising:
@@ -179,11 +185,18 @@ def search(source, recordings, directory, args, history=()):
     for session in sessions:
         group = [c for c in candidates if c['session'] is session]
         usable = [c for c in group if c['quality']['score'] >= profile.get('min_score', .30)]
-        winner = max(usable or group, key=lambda c: (c['selection_score'] if usable else c['quality']['score'], -c['seconds']), default=None)
+        winner = choose(usable, source, scene_history, selection_now) if usable else max(group, key=lambda c: c['quality']['score'], default=None)
         if winner:
-            winners.append(winner)
+            if source.get('scene_diversity'):
+                families = {c.get('scene_id') for c in usable if c.get('scene_id') and c.get('framing_score', 0) >= .35}
+                winners.extend(choose([c for c in usable if c.get('scene_id') == family], source, scene_history, selection_now)
+                               for family in sorted(families))
+                if not families:
+                    winners.append(winner)
+            else:
+                winners.append(winner)
     usable = [c for c in winners if c['quality']['score'] >= profile.get('min_score', .30)]
-    selected = max(usable or winners, key=lambda c: (c['selection_score'] if usable else c['quality']['score'], c['recording'].get('recorded_at') or ''), default=None)
+    selected = choose(usable, source, scene_history, selection_now) if usable else max(winners, key=lambda c: c['quality']['score'], default=None)
     best = dict(selected) if selected else None
     if best:
         best['session_winners'] = winners

@@ -12,9 +12,24 @@ The Axial source now opts into three complementary changes:
   archives return fewer unique clips; they do not fill slots with expired ones.
 - Spend the existing 24-frame allowance on coverage: eight evenly distributed
   moments from 2% to 98% of each clip, rather than refining around close-ups.
-- Add up to 0.18 to a quality-acceptable candidate's selection utility based on
-  similarity to source-specific whole-chimney references compared with tighter
-  textures and vent-base references. Original preference scores remain intact.
+- Add up to 0.18 to a quality-acceptable candidate's intrinsic utility based on
+  source-specific context references: chimney overview, vent base, and
+  plume/seafloor. Tight textures are contrasting references. Original owner
+  preference scores remain intact.
+- Keep each readable scene family's winner per recording, rather than losing
+  all but the highest-scoring family before final selection. Axial's bounded
+  session cache holds up to 12 images; other sources retain their existing limit.
+- Re-rank both fresh and cached candidates using the most recently shown scenes
+  and capture age. The latest scene receives a 0.22 utility penalty and the
+  preceding scene a 0.10 penalty; history older than 24 hours is ignored.
+  Capture age subtracts up to 0.10 utility over the 48-hour window. The intrinsic
+  model/quality/reference score remains stored separately from this presentation
+  decision, so cached scores do not freeze an old repetition penalty.
+
+When readable context views are available, final choice is among those views.
+If none is available, the ordinary quality-acceptable fallback remains possible.
+Scene rotation is a preference, not a requirement to choose an unreadable image.
+The quality gate is applied before rotation and reference similarity.
 
 `assets/axial-framing-v1.json` contains normalized ResNet18 appearance centroids,
 bounded parameters, a checksum identity and the precise reference recording
@@ -22,7 +37,8 @@ URLs, offsets and thumbnail hashes. References were visually curated by the
 implementation agent for framing. They are **not owner preference labels** and
 were not submitted to feedback or used to retrain the owner's model. The same
 frozen, checksum-verified CPU encoder used by the preference ranker extracts
-features. This is a source-specific reference guide, not a general zoom or
+features. Context-family centroids use the same verified feature space. This is
+a source-specific reference guide, not a general zoom or
 scientific subject detector. Different cameras require their own validation.
 
 Quality-rejected frames receive no framing bonus. If the encoder is unavailable,
@@ -30,7 +46,9 @@ selection falls back to the existing ranking and records `framing.status` as
 `unavailable` with the error. Invalid or modified guide contents fail checksum
 validation. Guide changes invalidate Axial's cached selection context; other
 sources keep their existing search and cache behavior. CI prepares the CPU
-encoder even when no owner model is ready.
+encoder even when no owner model is ready. Multiple scene winners from the
+same recording have distinct cache entries. Selected tours whose winners have
+left the cache are re-extracted rather than silently skipped.
 
 The 96 MiB video budget, recording/frame caps and current publication schedule
 remain in place. Capture age is bounded at discovery and rechecked immediately
@@ -85,3 +103,8 @@ The [three-day stateful demo](three-day-selection-demo.md) subsequently produced
 wider views at all 12 sampled checkpoints, but exposed weak visual variety and
 capture ages up to 46 hours. Its full gallery includes every output and the one
 partial-search incident, rather than a curated set of successful frames.
+
+The subsequent [scene-variety implementation and matched replay](scene-variety-validation.md)
+resolves the repeated-composition issue in those checkpoints: four selections
+from each of three context families, no adjacent repeated scene type, and mean
+capture age reduced from 27.6 to 22.3 hours, with the original age/quality limits.
