@@ -80,3 +80,8 @@ Regression coverage includes bursty and sparse discovery, strict age bounds,
 the unchanged quality gate, missing-encoder fallback, guide validation and cache
 invalidation, retention of selected older tours among six saved sessions, and
 cached reselection without unnecessary video decoding.
+
+The [three-day stateful demo](three-day-selection-demo.md) subsequently produced
+wider views at all 12 sampled checkpoints, but exposed weak visual variety and
+capture ages up to 46 hours. Its full gallery includes every output and the one
+partial-search incident, rather than a curated set of successful frames.
