@@ -2,7 +2,7 @@
   "schema_version": 1,
   "feature_space": "resnet18-imagenet1k-v1+quality-v1",
   "reviewer": "nikokoren",
-  "trained_at": "2026-12-03T04:22:19.414273+00:00",
+  "trained_at": "2026-12-04T05:36:26.924090+00:00",
   "status": "ready",
   "comparisons": 169,
   "pairwise_comparisons": 119,
