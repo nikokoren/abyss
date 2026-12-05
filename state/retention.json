@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "budget_bytes": 671088640,
+  "before_bytes": 854441529,
+  "after_bytes": 594453968,
+  "deleted_files": 24,
+  "deleted_bytes": 259985803,
+  "protected_image_files": 32,
+  "observation_pages": 538,
+  "versions_per_camera": 2,
+  "previews_per_camera": 12,
+  "budget_satisfied": true
+}

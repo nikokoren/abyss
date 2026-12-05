@@ -1,0 +1,195 @@
+{
+  "source_id": "ooi-international-district",
+  "source_name": "International District \u00b7 hydrothermal vents",
+  "source_type": "periodic_snapshot",
+  "description": "OOI still camera at Axial Seamount, International District, Tiny Towers; periodic snapshots, not live.",
+  "recorded_at": "2026-12-05T16:46:18+00:00",
+  "location": "Axial Seamount, International District, Tiny Towers",
+  "location_label": "International District",
+  "depth_m": 1521,
+  "depth_label": "~1,520 m",
+  "depth_status": "preliminary",
+  "depth_evidence": "https://github.com/ooi-integration/asset-management/blob/c294b195630a9df5f1b90dac9e8ab1ef6f8effb1/deployment/RS03INT1_Deploy.csv",
+  "frame_seconds": 0,
+  "captured_at": "2026-12-05T16:46:18+00:00",
+  "extracted_at": "2026-12-05T18:16:03.307102+00:00",
+  "processed_at": "2026-12-05T18:16:11.894643+00:00",
+  "published_at": "2026-12-05T18:16:11.894649+00:00",
+  "original_url": "https://rawdata.oceanobservatories.org/files/RS03INT1/MJ03C/CAMDSB303/2026/12/05/CAMDSB303_10.31.8.5_20261205T164618_UTC.jpg",
+  "attribution": "Ocean Observatories Initiative / Woods Hole Oceanographic Institution OOI Program Office / University of Washington; supported by the U.S. National Science Foundation, Cooperative Agreement 2244833",
+  "attribution_url": "https://oceanobservatories.org/how-to-use-acknowledge-and-cite-data/",
+  "attribution_embedded": true,
+  "license": "OOI User Terms and Conditions v2-00 (attribution required)",
+  "license_url": "https://oceanobservatories.org/wp-content/uploads/2022/12/1102-00020_Data_User_Terms_Conditions_OOI_2019-01-02_Ver_2-00.pdf",
+  "acknowledgment": "This material is based upon work supported by the Ocean Observatories Initiative (OOI), a major facility fully funded by the US National Science Foundation under Cooperative Agreement No. 2244833, and the Woods Hole Oceanographic Institution OOI Program Office.",
+  "data_doi": "https://doi.org/10.58046/OOI-RS03INT1",
+  "rights_review_url": "https://github.com/nikokoren/abyss/blob/main/docs/additional-cameras.md",
+  "timestamp_basis": "explicit_utc_filename",
+  "processing_note": "Full-resolution color photo for TRMNL, with native theme-aware credit. Downloadable still has a separate credit band. TRMNL resizes and dithers for the device.",
+  "preference": {
+    "model_id": "df11ad7262a55de40a494f67a77217f84a814484b2342dc4ce6a301f34295ee9",
+    "status": "active",
+    "error": null
+  },
+  "selection_score": 0.5405364,
+  "width": 5344,
+  "height": 4155,
+  "source_width": 5344,
+  "source_height": 4008,
+  "color_mode": "RGB",
+  "method": "native",
+  "quality": {
+    "score": 0.793518,
+    "base_score": 0.869768,
+    "brightness": 0.3253239889705883,
+    "clipped": 0.0344482421875,
+    "sharpness": 1,
+    "contrast": 0.9909001162163881,
+    "similarity": 0.9453125,
+    "fingerprint": "1111110100001000111110100000100011110010000010001111011111100010011111101110010011111000011011001111100001011000111000011101000011100110111000001110010101101000101001010011100010110101001010000111001110010000011011111010010011101110101101001110011000110100"
+  },
+  "selection_reason": "Best readable recent snapshot or video frame using quality, novelty and any active personal preference model",
+  "diagnostics": {
+    "search_mode": "ranked",
+    "strategy": "recent_snapshots",
+    "framing": {
+      "guide_id": null,
+      "status": "disabled",
+      "error": null
+    },
+    "preference": {
+      "model_id": "df11ad7262a55de40a494f67a77217f84a814484b2342dc4ce6a301f34295ee9",
+      "status": "active",
+      "error": null
+    },
+    "recordings_considered": 2,
+    "candidates_extracted": 2,
+    "coarse_extracted": 2,
+    "images_extracted": 2,
+    "fine_extracted": 0,
+    "bytes_downloaded": 40254164,
+    "byte_budget": 50331648,
+    "upstream_requests": 2,
+    "search_complete": true,
+    "budget_exhausted": false,
+    "elapsed_seconds": 13.244,
+    "recordings": [
+      {
+        "recording": {
+          "url": "https://rawdata.oceanobservatories.org/files/RS03INT1/MJ03C/CAMDSB303/2026/12/05/CAMDSB303_10.31.8.5_20261205T164618_UTC.jpg",
+          "recorded_at": "2026-12-05T16:46:18+00:00",
+          "media_type": "image"
+        },
+        "complete": true,
+        "duration_seconds": null,
+        "codec": "JPEG",
+        "coarse_requested": 1,
+        "coarse_extracted": 1,
+        "fine_requested": 0,
+        "fine_extracted": 0,
+        "bytes_downloaded": 20125013,
+        "upstream_requests": 1,
+        "errors": [],
+        "decoded_size": [
+          5344,
+          4008
+        ],
+        "original_size": [
+          5344,
+          4008
+        ],
+        "recording_bytes": null
+      },
+      {
+        "recording": {
+          "url": "https://rawdata.oceanobservatories.org/files/RS03INT1/MJ03C/CAMDSB303/2026/12/05/CAMDSB303_10.31.8.5_20261205T164613_UTC.jpg",
+          "recorded_at": "2026-12-05T16:46:13+00:00",
+          "media_type": "image"
+        },
+        "complete": true,
+        "duration_seconds": null,
+        "codec": "JPEG",
+        "coarse_requested": 1,
+        "coarse_extracted": 1,
+        "fine_requested": 0,
+        "fine_extracted": 0,
+        "bytes_downloaded": 20129151,
+        "upstream_requests": 1,
+        "errors": [],
+        "decoded_size": [
+          5344,
+          4008
+        ],
+        "original_size": [
+          5344,
+          4008
+        ],
+        "recording_bytes": null
+      }
+    ],
+    "candidate_scores": [
+      {
+        "recording_url": "https://rawdata.oceanobservatories.org/files/RS03INT1/MJ03C/CAMDSB303/2026/12/05/CAMDSB303_10.31.8.5_20261205T164618_UTC.jpg",
+        "frame_seconds": 0,
+        "stage": "snapshot",
+        "selection_score": 0.5405364,
+        "preference_score": 0.2313367,
+        "score": 0.793518,
+        "base_score": 0.869768,
+        "brightness": 0.3253239889705883,
+        "clipped": 0.0344482421875,
+        "sharpness": 1,
+        "contrast": 0.9909001162163881,
+        "similarity": 0.9453125,
+        "fingerprint": "1111110100001000111110100000100011110010000010001111011111100010011111101110010011111000011011001111100001011000111000011101000011100110111000001110010101101000101001010011100010110101001010000111001110010000011011111010010011101110101101001110011000110100"
+      },
+      {
+        "recording_url": "https://rawdata.oceanobservatories.org/files/RS03INT1/MJ03C/CAMDSB303/2026/12/05/CAMDSB303_10.31.8.5_20261205T164613_UTC.jpg",
+        "frame_seconds": 0,
+        "stage": "snapshot",
+        "selection_score": 0.536742,
+        "preference_score": 0.2272607,
+        "score": 0.789954,
+        "base_score": 0.872454,
+        "brightness": 0.32558000153186273,
+        "clipped": 0.032666015625,
+        "sharpness": 1,
+        "contrast": 0.9923811569529031,
+        "similarity": 0.953125,
+        "fingerprint": "1111110100001000111110100000100011110110000010001111010111100010111111101110010011111000011011001111100001011000111000011101000011100110111000001110010101101000101001010011100010110101001010000111001110000000011011111010010011101110101101001110011000110100"
+      }
+    ],
+    "session_winners": [
+      {
+        "recording_url": "https://rawdata.oceanobservatories.org/files/RS03INT1/MJ03C/CAMDSB303/2026/12/05/CAMDSB303_10.31.8.5_20261205T164618_UTC.jpg",
+        "frame_seconds": 0,
+        "quality_score": 0.793518,
+        "selection_score": 0.5405364,
+        "accepted": true
+      },
+      {
+        "recording_url": "https://rawdata.oceanobservatories.org/files/RS03INT1/MJ03C/CAMDSB303/2026/12/05/CAMDSB303_10.31.8.5_20261205T164613_UTC.jpg",
+        "frame_seconds": 0,
+        "quality_score": 0.789954,
+        "selection_score": 0.536742,
+        "accepted": true
+      }
+    ]
+  },
+  "fixture": false,
+  "selection_context": {
+    "model_id": "df11ad7262a55de40a494f67a77217f84a814484b2342dc4ce6a301f34295ee9",
+    "profile": "57704a19b4177839b45d907167cebbe70fa93344868b6a4ced68666d91cbb1e8"
+  },
+  "image_url": "https://nikokoren.github.io/abyss/sources/ooi-international-district/f2cfa6ab8d7855fa8d13.png",
+  "image_sha256": "f2cfa6ab8d7855fa8d13074ab4b0511e736c18aefc740243c13a515e9383c584",
+  "image_bytes": 48259734,
+  "display_image_url": "https://nikokoren.github.io/abyss/sources/ooi-international-district/8eaedf2cf38c037fe13f.png",
+  "display_image_sha256": "8eaedf2cf38c037fe13f5d64ab891750fda35de6b6f12448dc54a3c0b715ad04",
+  "display_image_bytes": 48222157,
+  "display_attribution_embedded": false,
+  "display_credit": "Data: OOI / WHOI OOI Program Office / UW | Supported by U.S. NSF 2244833",
+  "view_url": "https://nikokoren.github.io/abyss/i/956dab809e65e6e98e7a.html",
+  "qr_code_url": "https://nikokoren.github.io/abyss/i/956dab809e65e6e98e7a.png",
+  "preview_url": "https://nikokoren.github.io/abyss/i/956dab809e65e6e98e7a-preview.jpg"
+}

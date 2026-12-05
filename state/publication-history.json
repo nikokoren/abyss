@@ -1,0 +1,610 @@
+[
+  {
+    "published_at": "2026-11-22T01:29:10.519288+00:00",
+    "source_commit": "cac51278c152e7e8d36924e7edb169d528603afd",
+    "previous_output_commit": "53db020ea8bef6f4cdcd96df42f74ab18d44378d",
+    "run_id": "44971445973",
+    "retention": {
+      "schema_version": 1,
+      "budget_bytes": 671088640,
+      "before_bytes": 896128897,
+      "after_bytes": 653878470,
+      "deleted_files": 14,
+      "deleted_bytes": 242249529,
+      "protected_image_files": 20,
+      "observation_pages": 377,
+      "versions_per_camera": 2,
+      "previews_per_camera": 12,
+      "budget_satisfied": true
+    }
+  },
+  {
+    "published_at": "2026-11-22T11:44:58.059326+00:00",
+    "source_commit": "cac51278c152e7e8d36924e7edb169d528603afd",
+    "previous_output_commit": "c50f523adbfe1009efa35c1147b4c0cc8594b8cf",
+    "run_id": "45018520949",
+    "retention": {
+      "schema_version": 1,
+      "budget_bytes": 671088640,
+      "before_bytes": 900276394,
+      "after_bytes": 648590563,
+      "deleted_files": 17,
+      "deleted_bytes": 251684655,
+      "protected_image_files": 20,
+      "observation_pages": 382,
+      "versions_per_camera": 2,
+      "previews_per_camera": 12,
+      "budget_satisfied": true
+    }
+  },
+  {
+    "published_at": "2026-11-22T19:55:51.352356+00:00",
+    "source_commit": "cac51278c152e7e8d36924e7edb169d528603afd",
+    "previous_output_commit": "6576323ba6fdd76a45a18329c27432034229fa41",
+    "run_id": "45063040204",
+    "retention": {
+      "schema_version": 1,
+      "budget_bytes": 671088640,
+      "before_bytes": 896163962,
+      "after_bytes": 648987348,
+      "deleted_files": 17,
+      "deleted_bytes": 247175438,
+      "protected_image_files": 20,
+      "observation_pages": 387,
+      "versions_per_camera": 2,
+      "previews_per_camera": 12,
+      "budget_satisfied": true
+    }
+  },
+  {
+    "published_at": "2026-11-23T01:54:29.220620+00:00",
+    "source_commit": "cac51278c152e7e8d36924e7edb169d528603afd",
+    "previous_output_commit": "a42b0f15ca835c64b40b2cb04ebe6927635d801f",
+    "run_id": "45096788547",
+    "retention": {
+      "schema_version": 1,
+      "budget_bytes": 671088640,
+      "before_bytes": 890899150,
+      "after_bytes": 651618239,
+      "deleted_files": 14,
+      "deleted_bytes": 239280013,
+      "protected_image_files": 20,
+      "observation_pages": 391,
+      "versions_per_camera": 2,
+      "previews_per_camera": 12,
+      "budget_satisfied": true
+    }
+  },
+  {
+    "published_at": "2026-11-23T13:18:27.311451+00:00",
+    "source_commit": "cac51278c152e7e8d36924e7edb169d528603afd",
+    "previous_output_commit": "d119cbde0ce268b9431ae73aa888cbcd7b20d084",
+    "run_id": "45181960728",
+    "retention": {
+      "schema_version": 1,
+      "budget_bytes": 671088640,
+      "before_bytes": 898652463,
+      "after_bytes": 650450408,
+      "deleted_files": 17,
+      "deleted_bytes": 248200879,
+      "protected_image_files": 20,
+      "observation_pages": 396,
+      "versions_per_camera": 2,
+      "previews_per_camera": 12,
+      "budget_satisfied": true
+    }
+  },
+  {
+    "published_at": "2026-11-24T02:25:18.429261+00:00",
+    "source_commit": "cac51278c152e7e8d36924e7edb169d528603afd",
+    "previous_output_commit": "843197bf40e43202cbf76adcbc6f49010e970ca4",
+    "run_id": "45311837519",
+    "retention": {
+      "schema_version": 1,
+      "budget_bytes": 671088640,
+      "before_bytes": 900221092,
+      "after_bytes": 651762158,
+      "deleted_files": 17,
+      "deleted_bytes": 248457758,
+      "protected_image_files": 20,
+      "observation_pages": 401,
+      "versions_per_camera": 2,
+      "previews_per_camera": 12,
+      "budget_satisfied": true
+    }
+  },
+  {
+    "published_at": "2026-11-24T14:01:01.438770+00:00",
+    "source_commit": "cac51278c152e7e8d36924e7edb169d528603afd",
+    "previous_output_commit": "397a159e772ae552e491a6e07304fca25e7c6f28",
+    "run_id": "45408812775",
+    "retention": {
+      "schema_version": 1,
+      "budget_bytes": 671088640,
+      "before_bytes": 901723032,
+      "after_bytes": 654853217,
+      "deleted_files": 17,
+      "deleted_bytes": 246868639,
+      "protected_image_files": 20,
+      "observation_pages": 406,
+      "versions_per_camera": 2,
+      "previews_per_camera": 12,
+      "budget_satisfied": true
+    }
+  },
+  {
+    "published_at": "2026-11-25T00:01:56.525536+00:00",
+    "source_commit": "cac51278c152e7e8d36924e7edb169d528603afd",
+    "previous_output_commit": "3833b60bdd4190313ad83bdf846c779f94e7bb39",
+    "run_id": "45514164109",
+    "retention": {
+      "schema_version": 1,
+      "budget_bytes": 671088640,
+      "before_bytes": 905390884,
+      "after_bytes": 655664869,
+      "deleted_files": 17,
+      "deleted_bytes": 249724839,
+      "protected_image_files": 20,
+      "observation_pages": 411,
+      "versions_per_camera": 2,
+      "previews_per_camera": 12,
+      "budget_satisfied": true
+    }
+  },
+  {
+    "published_at": "2026-11-25T08:55:33.956712+00:00",
+    "source_commit": "cac51278c152e7e8d36924e7edb169d528603afd",
+    "previous_output_commit": "c365572f151655a812ada47e2e0a48a0698cfac9",
+    "run_id": "45579942414",
+    "retention": {
+      "schema_version": 1,
+      "budget_bytes": 671088640,
+      "before_bytes": 905138048,
+      "after_bytes": 655407411,
+      "deleted_files": 17,
+      "deleted_bytes": 249729461,
+      "protected_image_files": 20,
+      "observation_pages": 416,
+      "versions_per_camera": 2,
+      "previews_per_camera": 12,
+      "budget_satisfied": true
+    }
+  },
+  {
+    "published_at": "2026-11-25T09:40:58.237729+00:00",
+    "source_commit": "48f6ed480027250e8b229f9c794509ea10513e49",
+    "previous_output_commit": "3eba815e09ab2fe1e85b284bf3d6cd5560bdce49",
+    "run_id": "45587316266",
+    "retention": {
+      "schema_version": 1,
+      "budget_bytes": 671088640,
+      "before_bytes": 884044604,
+      "after_bytes": 654046755,
+      "deleted_files": 8,
+      "deleted_bytes": 229997507,
+      "protected_image_files": 20,
+      "observation_pages": 418,
+      "versions_per_camera": 2,
+      "previews_per_camera": 12,
+      "budget_satisfied": true
+    }
+  },
+  {
+    "published_at": "2026-11-25T19:30:07.102615+00:00",
+    "source_commit": "48f6ed480027250e8b229f9c794509ea10513e49",
+    "previous_output_commit": "8e0cd837c00026acd5fb4b9f0e83463a0c3378ab",
+    "run_id": "45685169273",
+    "retention": {
+      "schema_version": 1,
+      "budget_bytes": 671088640,
+      "before_bytes": 901864084,
+      "after_bytes": 652790876,
+      "deleted_files": 17,
+      "deleted_bytes": 249072032,
+      "protected_image_files": 20,
+      "observation_pages": 423,
+      "versions_per_camera": 2,
+      "previews_per_camera": 12,
+      "budget_satisfied": true
+    }
+  },
+  {
+    "published_at": "2026-11-26T03:43:00.799399+00:00",
+    "source_commit": "48f6ed480027250e8b229f9c794509ea10513e49",
+    "previous_output_commit": "ae3b12e56ee1896d373229a3af5e4440605a2e15",
+    "run_id": "45750264866",
+    "retention": {
+      "schema_version": 1,
+      "budget_bytes": 671088640,
+      "before_bytes": 892439226,
+      "after_bytes": 649097867,
+      "deleted_files": 14,
+      "deleted_bytes": 243340461,
+      "protected_image_files": 20,
+      "observation_pages": 427,
+      "versions_per_camera": 2,
+      "previews_per_camera": 12,
+      "budget_satisfied": true
+    }
+  },
+  {
+    "published_at": "2026-11-26T17:10:40.149070+00:00",
+    "source_commit": "48f6ed480027250e8b229f9c794509ea10513e49",
+    "previous_output_commit": "364e12a1632ba8b0e6058a45fdffe65029157530",
+    "run_id": "45864717208",
+    "retention": {
+      "schema_version": 1,
+      "budget_bytes": 671088640,
+      "before_bytes": 900071418,
+      "after_bytes": 651834803,
+      "deleted_files": 17,
+      "deleted_bytes": 248235439,
+      "protected_image_files": 20,
+      "observation_pages": 432,
+      "versions_per_camera": 2,
+      "previews_per_camera": 12,
+      "budget_satisfied": true
+    }
+  },
+  {
+    "published_at": "2026-11-27T01:53:39.638453+00:00",
+    "source_commit": "48f6ed480027250e8b229f9c794509ea10513e49",
+    "previous_output_commit": "1e4733a74ec79398c2e0c712670a37971552807c",
+    "run_id": "45924710441",
+    "retention": {
+      "schema_version": 1,
+      "budget_bytes": 671088640,
+      "before_bytes": 895799595,
+      "after_bytes": 649308594,
+      "deleted_files": 17,
+      "deleted_bytes": 246489825,
+      "protected_image_files": 20,
+      "observation_pages": 437,
+      "versions_per_camera": 2,
+      "previews_per_camera": 12,
+      "budget_satisfied": true
+    }
+  },
+  {
+    "published_at": "2026-11-27T12:50:02.950724+00:00",
+    "source_commit": "48f6ed480027250e8b229f9c794509ea10513e49",
+    "previous_output_commit": "111773085a88d1536b33bb6607fc4adf73db8a88",
+    "run_id": "46001514642",
+    "retention": {
+      "schema_version": 1,
+      "budget_bytes": 671088640,
+      "before_bytes": 897615328,
+      "after_bytes": 647747095,
+      "deleted_files": 17,
+      "deleted_bytes": 249867057,
+      "protected_image_files": 20,
+      "observation_pages": 442,
+      "versions_per_camera": 2,
+      "previews_per_camera": 12,
+      "budget_satisfied": true
+    }
+  },
+  {
+    "published_at": "2026-11-27T23:38:57.228780+00:00",
+    "source_commit": "48f6ed480027250e8b229f9c794509ea10513e49",
+    "previous_output_commit": "fcb4b7b5413d8441e5b11aa85b494cd4bca4fe13",
+    "run_id": "46083192085",
+    "retention": {
+      "schema_version": 1,
+      "budget_bytes": 671088640,
+      "before_bytes": 895104720,
+      "after_bytes": 650454370,
+      "deleted_files": 17,
+      "deleted_bytes": 244649174,
+      "protected_image_files": 20,
+      "observation_pages": 447,
+      "versions_per_camera": 2,
+      "previews_per_camera": 12,
+      "budget_satisfied": true
+    }
+  },
+  {
+    "published_at": "2026-11-28T08:10:33.951780+00:00",
+    "source_commit": "48f6ed480027250e8b229f9c794509ea10513e49",
+    "previous_output_commit": "e5f2f367f872193339c628538c53fecf69bff17c",
+    "run_id": "46124165340",
+    "retention": {
+      "schema_version": 1,
+      "budget_bytes": 671088640,
+      "before_bytes": 899632967,
+      "after_bytes": 651534245,
+      "deleted_files": 17,
+      "deleted_bytes": 248097546,
+      "protected_image_files": 20,
+      "observation_pages": 452,
+      "versions_per_camera": 2,
+      "previews_per_camera": 12,
+      "budget_satisfied": true
+    }
+  },
+  {
+    "published_at": "2026-11-28T17:44:09.762370+00:00",
+    "source_commit": "48f6ed480027250e8b229f9c794509ea10513e49",
+    "previous_output_commit": "0e98f03ed84752d9d8572857dfa34375e1a6138e",
+    "run_id": "46171629473",
+    "retention": {
+      "schema_version": 1,
+      "budget_bytes": 671088640,
+      "before_bytes": 897714858,
+      "after_bytes": 650570915,
+      "deleted_files": 17,
+      "deleted_bytes": 247142767,
+      "protected_image_files": 20,
+      "observation_pages": 457,
+      "versions_per_camera": 2,
+      "previews_per_camera": 12,
+      "budget_satisfied": true
+    }
+  },
+  {
+    "published_at": "2026-11-28T23:48:41.132449+00:00",
+    "source_commit": "48f6ed480027250e8b229f9c794509ea10513e49",
+    "previous_output_commit": "c3d88e2ccff3c6ccd67516ea005c3560b377d719",
+    "run_id": "46203184284",
+    "retention": {
+      "schema_version": 1,
+      "budget_bytes": 671088640,
+      "before_bytes": 889891173,
+      "after_bytes": 646915064,
+      "deleted_files": 14,
+      "deleted_bytes": 242975211,
+      "protected_image_files": 20,
+      "observation_pages": 461,
+      "versions_per_camera": 2,
+      "previews_per_camera": 12,
+      "budget_satisfied": true
+    }
+  },
+  {
+    "published_at": "2026-11-29T07:47:25.354600+00:00",
+    "source_commit": "48f6ed480027250e8b229f9c794509ea10513e49",
+    "previous_output_commit": "efba347cbf8f8d7c52fd019ce03d137fa5e0a327",
+    "run_id": "46239244693",
+    "retention": {
+      "schema_version": 1,
+      "budget_bytes": 671088640,
+      "before_bytes": 894422343,
+      "after_bytes": 647681232,
+      "deleted_files": 17,
+      "deleted_bytes": 246739935,
+      "protected_image_files": 20,
+      "observation_pages": 466,
+      "versions_per_camera": 2,
+      "previews_per_camera": 12,
+      "budget_satisfied": true
+    }
+  },
+  {
+    "published_at": "2026-11-29T18:02:26.350088+00:00",
+    "source_commit": "48f6ed480027250e8b229f9c794509ea10513e49",
+    "previous_output_commit": "adfb2858ac37404ddfcf13de520caf00c4838e0f",
+    "run_id": "46292594142",
+    "retention": {
+      "schema_version": 1,
+      "budget_bytes": 671088640,
+      "before_bytes": 894168930,
+      "after_bytes": 649237056,
+      "deleted_files": 17,
+      "deleted_bytes": 244930698,
+      "protected_image_files": 20,
+      "observation_pages": 471,
+      "versions_per_camera": 2,
+      "previews_per_camera": 12,
+      "budget_satisfied": true
+    }
+  },
+  {
+    "published_at": "2026-11-30T00:31:35.257782+00:00",
+    "source_commit": "48f6ed480027250e8b229f9c794509ea10513e49",
+    "previous_output_commit": "22ce3e847ebf3f9de7c886b4870f86677d2da93a",
+    "run_id": "46329107493",
+    "retention": {
+      "schema_version": 1,
+      "budget_bytes": 671088640,
+      "before_bytes": 892836827,
+      "after_bytes": 652176100,
+      "deleted_files": 14,
+      "deleted_bytes": 240659829,
+      "protected_image_files": 20,
+      "observation_pages": 475,
+      "versions_per_camera": 2,
+      "previews_per_camera": 12,
+      "budget_satisfied": true
+    }
+  },
+  {
+    "published_at": "2026-11-30T14:02:40.577564+00:00",
+    "source_commit": "48f6ed480027250e8b229f9c794509ea10513e49",
+    "previous_output_commit": "1c817bf606a95766a06f2076a5697ee9b6c1c306",
+    "run_id": "46434058517",
+    "retention": {
+      "schema_version": 1,
+      "budget_bytes": 671088640,
+      "before_bytes": 899462864,
+      "after_bytes": 651021369,
+      "deleted_files": 17,
+      "deleted_bytes": 248440319,
+      "protected_image_files": 20,
+      "observation_pages": 480,
+      "versions_per_camera": 2,
+      "previews_per_camera": 12,
+      "budget_satisfied": true
+    }
+  },
+  {
+    "published_at": "2026-12-01T05:57:54.106312+00:00",
+    "source_commit": "48f6ed480027250e8b229f9c794509ea10513e49",
+    "previous_output_commit": "58f99f6762a3c50695c00fd5beaff4deff916175",
+    "run_id": "46586416569",
+    "retention": {
+      "schema_version": 1,
+      "budget_bytes": 671088640,
+      "before_bytes": 901564376,
+      "after_bytes": 653302210,
+      "deleted_files": 17,
+      "deleted_bytes": 248260990,
+      "protected_image_files": 20,
+      "observation_pages": 485,
+      "versions_per_camera": 2,
+      "previews_per_camera": 12,
+      "budget_satisfied": true
+    }
+  },
+  {
+    "published_at": "2026-12-02T03:22:25.303114+00:00",
+    "source_commit": "48f6ed480027250e8b229f9c794509ea10513e49",
+    "previous_output_commit": "4faf3095bca042dacfd734be2bb1b4936c5e6b2f",
+    "run_id": "46799919854",
+    "retention": {
+      "schema_version": 1,
+      "budget_bytes": 671088640,
+      "before_bytes": 898314221,
+      "after_bytes": 650985287,
+      "deleted_files": 17,
+      "deleted_bytes": 247327758,
+      "protected_image_files": 20,
+      "observation_pages": 490,
+      "versions_per_camera": 2,
+      "previews_per_camera": 12,
+      "budget_satisfied": true
+    }
+  },
+  {
+    "published_at": "2026-12-02T22:27:03.923641+00:00",
+    "source_commit": "1b0b73164c1b54a4b36a51a0c420e00e87e9e1b3",
+    "previous_output_commit": "da2b32bc19d9c1087be2c7a431363380177ebb09",
+    "run_id": "46984449558",
+    "retention": {
+      "schema_version": 1,
+      "budget_bytes": 671088640,
+      "before_bytes": 898665902,
+      "after_bytes": 667397278,
+      "deleted_files": 11,
+      "deleted_bytes": 231267904,
+      "protected_image_files": 26,
+      "observation_pages": 495,
+      "versions_per_camera": 2,
+      "previews_per_camera": 12,
+      "budget_satisfied": true
+    }
+  },
+  {
+    "published_at": "2026-12-03T02:45:53.885885+00:00",
+    "source_commit": "1b0b73164c1b54a4b36a51a0c420e00e87e9e1b3",
+    "previous_output_commit": "ce685e4845b983af3e5fe13ba948bd4864f1c356",
+    "run_id": "47021708170",
+    "retention": {
+      "schema_version": 1,
+      "budget_bytes": 671088640,
+      "before_bytes": 912024098,
+      "after_bytes": 592864065,
+      "deleted_files": 13,
+      "deleted_bytes": 319159145,
+      "protected_image_files": 32,
+      "observation_pages": 500,
+      "versions_per_camera": 2,
+      "previews_per_camera": 12,
+      "budget_satisfied": true
+    }
+  },
+  {
+    "published_at": "2026-12-04T04:37:59.487720+00:00",
+    "source_commit": "1b0b73164c1b54a4b36a51a0c420e00e87e9e1b3",
+    "previous_output_commit": "07fad5d22faf82df4c3597cf7c3215b1a0694f4a",
+    "run_id": "47267525604",
+    "retention": {
+      "schema_version": 1,
+      "budget_bytes": 671088640,
+      "before_bytes": 848213104,
+      "after_bytes": 586694379,
+      "deleted_files": 21,
+      "deleted_bytes": 261517245,
+      "protected_image_files": 32,
+      "observation_pages": 507,
+      "versions_per_camera": 2,
+      "previews_per_camera": 12,
+      "budget_satisfied": true
+    }
+  },
+  {
+    "published_at": "2026-12-04T15:08:50.689768+00:00",
+    "source_commit": "1b0b73164c1b54a4b36a51a0c420e00e87e9e1b3",
+    "previous_output_commit": "10bc613fc48d054a2773d67258a936ee834d0f65",
+    "run_id": "47360888410",
+    "retention": {
+      "schema_version": 1,
+      "budget_bytes": 671088640,
+      "before_bytes": 842907401,
+      "after_bytes": 587717474,
+      "deleted_files": 23,
+      "deleted_bytes": 255188195,
+      "protected_image_files": 32,
+      "observation_pages": 514,
+      "versions_per_camera": 2,
+      "previews_per_camera": 12,
+      "budget_satisfied": true
+    }
+  },
+  {
+    "published_at": "2026-12-04T22:40:58.542944+00:00",
+    "source_commit": "1b0b73164c1b54a4b36a51a0c420e00e87e9e1b3",
+    "previous_output_commit": "eb231b23896756a059ce3c5c7bc771162f58ee03",
+    "run_id": "47439675421",
+    "retention": {
+      "schema_version": 1,
+      "budget_bytes": 671088640,
+      "before_bytes": 840391399,
+      "after_bytes": 587029764,
+      "deleted_files": 22,
+      "deleted_bytes": 253360029,
+      "protected_image_files": 32,
+      "observation_pages": 521,
+      "versions_per_camera": 2,
+      "previews_per_camera": 12,
+      "budget_satisfied": true
+    }
+  },
+  {
+    "published_at": "2026-12-05T08:08:40.214828+00:00",
+    "source_commit": "1b0b73164c1b54a4b36a51a0c420e00e87e9e1b3",
+    "previous_output_commit": "389edf866055b4720b3664890ee56a777ba94d50",
+    "run_id": "47497134909",
+    "retention": {
+      "schema_version": 1,
+      "budget_bytes": 671088640,
+      "before_bytes": 856044318,
+      "after_bytes": 590301694,
+      "deleted_files": 30,
+      "deleted_bytes": 265740210,
+      "protected_image_files": 32,
+      "observation_pages": 530,
+      "versions_per_camera": 2,
+      "previews_per_camera": 12,
+      "budget_satisfied": true
+    }
+  },
+  {
+    "published_at": "2026-12-05T18:16:25.670718+00:00",
+    "source_commit": "1b0b73164c1b54a4b36a51a0c420e00e87e9e1b3",
+    "previous_output_commit": "839b0f972f4ec9ad4e1bd178af2234a2f83d86c3",
+    "run_id": "47552227517",
+    "retention": {
+      "schema_version": 1,
+      "budget_bytes": 671088640,
+      "before_bytes": 854441529,
+      "after_bytes": 594453968,
+      "deleted_files": 24,
+      "deleted_bytes": 259985803,
+      "protected_image_files": 32,
+      "observation_pages": 538,
+      "versions_per_camera": 2,
+      "previews_per_camera": 12,
+      "budget_satisfied": true
+    }
+  }
+]
