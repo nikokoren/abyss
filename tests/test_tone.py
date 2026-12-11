@@ -115,6 +115,32 @@ class ToneTests(unittest.TestCase):
             self.assertTrue(all(p.exists() for p in files.values()))
 
 
+class AdaptiveWiringTests(unittest.TestCase):
+    def test_sixteen_shade_screens_get_the_adaptive_curve_for_every_opt_in(self):
+        image = lamp_lit_seabed()
+        expected = np.asarray(adaptive_tone(image)[0].convert('L'))
+        for setting in (True, 'adaptive'):
+            with self.subTest(setting=setting):
+                np.testing.assert_array_equal(np.asarray(display_variants(image, setting)['4bit']), expected)
+
+    def test_four_shade_screens_keep_oregon_profile_unless_adaptive(self):
+        image = lamp_lit_seabed()
+        legacy = display_variants(image, True)
+        np.testing.assert_array_equal(np.asarray(legacy['2bit']), np.asarray(tone_map(image, '2bit')))
+        adaptive = display_variants(image, 'adaptive')
+        self.assertIs(adaptive['2bit'], adaptive['4bit'])
+
+    def test_adaptive_source_publishes_one_stored_file_for_both_depths(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            root, image = Path(temporary), lamp_lit_seabed()
+            metadata = {'source_id': 'camera', 'source_name': 'Camera', 'published_at': '2026-12-11T00:00:00+00:00',
+                        'original_url': 'https://source.example/frame.jpg'}
+            result = publish(root, {'id': 'camera'}, image, metadata, BASE, display_image=image,
+                             display_variants=display_variants(image, 'adaptive'))
+            self.assertEqual(result['display_image_2bit_url'], result['display_image_4bit_url'])
+            self.assertEqual(len(list((root / 'public' / 'sources' / 'camera').glob('*.png'))), 2)  # clean photo + one grey
+
+
 class ToneLayoutTests(unittest.TestCase):
     def test_layouts_show_one_rendition_per_screen_depth(self):
         data = catalog()

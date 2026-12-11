@@ -129,15 +129,19 @@ renderer for its active device. The QR image has no such flag.
 By default there is no Abyss grayscale conversion, contrast adjustment,
 sharpening or dithering in `native` delivery mode.
 
-**Per-depth tone mapping (opt-in).** Dim, unevenly lit cameras can set
-`"display_tone": true` in `sources.json` (currently Oregon Offshore only). Each
-publish then adds two full-resolution grayscale PNGs, built by `abyss/tone.py`:
-partial lamp-falloff flattening with a capped gain, contrast-limited adaptive
-histogram equalization (CLAHE), a darker rendering of red so anemones separate
-from grey sand, and a black/white point stretch. `display_image_4bit_url` uses a
-gentle curve for 16-shade screens such as TRMNL X; `display_image_2bit_url` uses
-a firmer one for 4-shade OG screens, which most OG units have after the 2-bit
-firmware update (1-bit OG falls back to it too). The layouts render both with
+**Per-depth tone mapping (opt-in).** Set `"display_tone"` in `sources.json`; all
+four published cameras do. Each publish then adds full-resolution grayscale PNGs
+built by `abyss/tone.py`. `display_image_4bit_url`, for 16-shade screens such as
+TRMNL X, is the adaptive curve: a 0.5 to 99.5 percentile stretch, then a gamma
+(0.9 to 1.5) that moves the median toward mid grey, so dark scenes are lifted and
+bright flat ones slightly darkened. `"display_tone": "adaptive"` uses that same
+image for `display_image_2bit_url`, stored once. `"display_tone": true` (Oregon
+Offshore) keeps a firmer 4-shade profile for the 2-bit OG screens, which most OG
+units have after the 2-bit firmware update (1-bit OG falls back to it too): partial
+lamp-falloff flattening with a capped gain, contrast-limited adaptive histogram
+equalization (CLAHE), a darker rendering of red so anemones separate from grey
+sand, and a black/white point stretch. The adaptive curve was chosen over that
+profile on the 16-shade simulation (Dec 2026); it is not yet checked on a panel. The layouts render both with
 `image-dither`. Framework classes `1bit:hidden 2bit:hidden` and
 `hidden 1bit:block 2bit:block` show exactly one per screen, and screens that
 are neither 1-bit nor 2-bit get the 4-bit image. Nothing is resized, cropped,

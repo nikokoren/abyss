@@ -19,7 +19,7 @@ PROFILES = {
              'white': 99.5, 'gamma': 1.0, 'red_accent': .5},
 }
 DEPTHS = tuple(PROFILES)
-TONE_REVISION = 2  # Bump when PROFILES or the algorithm change, to republish.
+TONE_REVISION = 3  # Bump when PROFILES or the algorithm change, to republish.
 STATS_EDGE = 1024  # Long edge of the statistics copy; output stays full size.
 
 
@@ -130,11 +130,18 @@ def tone_map(image, depth, overrides=None):
 
 
 def display_variants(image, settings):
-    """Depth-keyed renditions when a source opts in with ``display_tone``."""
+    """Depth-keyed renditions when a source opts in with ``display_tone``.
+
+    16 shade screens (TRMNL X) always get the adaptive curve. 4 shade screens get
+    the same image for ``"adaptive"`` sources (stored once), or the firmer
+    lamp-falloff profile for sources that set ``true`` (Oregon Offshore).
+    """
     if not settings:
         return {}
     overrides = settings if isinstance(settings, dict) else {}
-    return {depth: tone_map(image, depth, overrides.get(depth)) for depth in DEPTHS}
+    four = adaptive_tone(image, **overrides.get('4bit', {}))[0].convert('L')
+    two = four if settings == 'adaptive' else tone_map(image, '2bit', overrides.get('2bit'))
+    return {'4bit': four, '2bit': two}
 
 
 def adaptive_tone(image, lo=.5, hi=99.5, target=.45, gmin=.9, gmax=1.5):
@@ -142,16 +149,21 @@ def adaptive_tone(image, lo=.5, hi=99.5, target=.45, gmin=.9, gmax=1.5):
 
     Returns ``(RGB image, gamma)``. Dark scenes are lifted (up to ``gmax``) and
     bright flat scenes darkened slightly (down to ``gmin``). Colour is kept.
+    The curve depends only on pixel value, so it is applied as a 256 entry
+    lookup table, which stays cheap on 5344 x 4008 frames.
     """
-    rgb = np.asarray(image.convert('RGB'), dtype=np.float64) / 255
-    luma = np.asarray(image.convert('L'), dtype=np.float64) / 255
-    low, high = np.percentile(luma, [lo, hi])
+    rgb = image.convert('RGB')
+    histogram = np.asarray(rgb.convert('L').histogram(), dtype=np.float64)
+    cdf = np.cumsum(histogram) / histogram.sum()
+    level = lambda percent: int(np.searchsorted(cdf, percent / 100)) / 255
+    low, high = level(lo), level(hi)
     if high - low < .1:  # Near flat frame: skip the stretch rather than amplify noise.
         low, high = 0., 1.
-    median = float(np.clip(np.median(np.clip((luma - low) / (high - low), 0, 1)), .02, .98))
+    median = float(np.clip((level(50) - low) / (high - low), .02, .98))
     gamma = float(np.clip(np.log(median) / np.log(target), gmin, gmax))
-    out = 255 * np.clip((rgb - low) / (high - low), 0, 1) ** (1 / gamma)
-    return Image.fromarray(np.round(out).astype(np.uint8)), gamma
+    ramp = np.clip((np.arange(256) / 255 - low) / (high - low), 0, 1)
+    table = np.round(255 * ramp ** (1 / gamma)).astype(np.uint8).tolist()
+    return rgb.point(table * 3), gamma
 
 
 def simulate_16(image, dither=True):

@@ -30,6 +30,7 @@
         "Data: OOI / WHOI OOI Program Office / UW | Supported by U.S. NSF 2244833"
       ],
       "status": "validated",
+      "display_tone": "adaptive",
       "validation": {
         "retrieval_at": "2026-10-27T22:46:24.574855+00:00",
         "terms_reviewed_at": "2026-10-28",
@@ -478,6 +479,7 @@
       "camera_code": "CAMDSB103",
       "base_url": "https://rawdata.oceanobservatories.org/files/RS01SUM2/MJ01B/CAMDSB103/",
       "status": "validated",
+      "display_tone": "adaptive",
       "timestamp_basis": "explicit_utc_filename",
       "completion_delay_minutes": 5,
       "images_per_search": 2,
@@ -633,6 +635,7 @@
       "camera_code": "CAMDSB303",
       "base_url": "https://rawdata.oceanobservatories.org/files/RS03INT1/MJ03C/CAMDSB303/",
       "status": "validated",
+      "display_tone": "adaptive",
       "timestamp_basis": "explicit_utc_filename",
       "completion_delay_minutes": 5,
       "images_per_search": 2,
