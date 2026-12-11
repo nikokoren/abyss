@@ -6,7 +6,7 @@ Nothing here resizes, crops, denoises or sharpens the frame: each output pixel
 is its input pixel through a smoothly varying, location-dependent tone curve.
 """
 import numpy as np
-from PIL import Image
+from PIL import Image, ImageDraw, ImageOps
 
 # Tuned on Oregon Offshore frames: a bright, hazy centre falling off to a dark
 # top edge, with grey animals and red anemones on grey sand. 2-bit screens (OG
@@ -135,3 +135,56 @@ def display_variants(image, settings):
         return {}
     overrides = settings if isinstance(settings, dict) else {}
     return {depth: tone_map(image, depth, overrides.get(depth)) for depth in DEPTHS}
+
+
+def adaptive_tone(image, lo=.5, hi=99.5, target=.45, gmin=.9, gmax=1.5):
+    """Percentile stretch, then the gamma that moves the median toward ``target``.
+
+    Returns ``(RGB image, gamma)``. Dark scenes are lifted (up to ``gmax``) and
+    bright flat scenes darkened slightly (down to ``gmin``). Colour is kept.
+    """
+    rgb = np.asarray(image.convert('RGB'), dtype=np.float64) / 255
+    luma = np.asarray(image.convert('L'), dtype=np.float64) / 255
+    low, high = np.percentile(luma, [lo, hi])
+    if high - low < .1:  # Near flat frame: skip the stretch rather than amplify noise.
+        low, high = 0., 1.
+    median = float(np.clip(np.median(np.clip((luma - low) / (high - low), 0, 1)), .02, .98))
+    gamma = float(np.clip(np.log(median) / np.log(target), gmin, gmax))
+    out = 255 * np.clip((rgb - low) / (high - low), 0, 1) ** (1 / gamma)
+    return Image.fromarray(np.round(out).astype(np.uint8)), gamma
+
+
+def simulate_16(image, dither=True):
+    """Preview of the TRMNL X panel: 16 greys in steps of 17, returned as ``L``."""
+    palette = Image.new('P', (1, 1))
+    palette.putpalette([v for i in range(16) for v in (i * 17,) * 3] + [0] * 720)
+    method = Image.Dither.FLOYDSTEINBERG if dither else Image.Dither.NONE
+    indices = np.asarray(image.convert('L').convert('RGB').quantize(palette=palette, dither=method))
+    return Image.fromarray((indices * 17).astype(np.uint8))
+
+
+def level_stats(image):
+    """Share of pixels in the 3 darkest and 6 brightest of 16 levels, and levels used."""
+    levels = np.asarray(simulate_16(image, dither=False)) // 17
+    share = np.bincount(levels.ravel(), minlength=16) / levels.size
+    return {'dark_share': round(float(share[:3].sum()), 4), 'bright_share': round(float(share[10:].sum()), 4),
+            'levels_used': int((share > .005).sum())}
+
+
+def tone_comparison(image, size=(1872, 1404), panel=(624, 468)):
+    """Side by side 16 level previews: as published, current ``tone_map``, adaptive curve.
+
+    Returns ``(sheet, report)``. Photo only: no source credit band, no TRMNL resize.
+    """
+    base = ImageOps.fit(image.convert('RGB'), size, Image.Resampling.LANCZOS)
+    adaptive, gamma = adaptive_tone(base)
+    variants = [('as published', base.convert('L'), {}),
+                ('current tone_map 4bit', tone_map(base, '4bit'), {}),
+                (f'adaptive gamma {gamma:.2f}', adaptive, {'gamma': round(gamma, 3)})]
+    sheet = Image.new('L', (panel[0] * len(variants), panel[1] + 20), 255)
+    draw, report = ImageDraw.Draw(sheet), []
+    for i, (label, rendition, extra) in enumerate(variants):
+        sheet.paste(simulate_16(rendition).resize(panel, Image.Resampling.BOX), (i * panel[0], 20))
+        draw.text((i * panel[0] + 6, 5), f'{label} (16 level, dithered)', fill=0)
+        report.append({'variant': label, **extra, **level_stats(rendition)})
+    return sheet, report

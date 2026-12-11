@@ -9,7 +9,7 @@ from PIL import Image
 
 from abyss.publication import publish
 from abyss.retention import retain
-from abyss.tone import DEPTHS, display_variants, tone_map
+from abyss.tone import DEPTHS, adaptive_tone, display_variants, level_stats, simulate_16, tone_comparison, tone_map
 from test_trmnl import LAYOUTS, Markup, catalog, render
 
 BASE = 'https://site.example/abyss'
@@ -23,6 +23,38 @@ def lamp_lit_seabed(width=400, height=300):
     rgb = np.stack([base, base * .98, base * .92], axis=-1)
     rgb[200:215, 300:315] = (150, 60, 60)  # Red on sand: similar luminance, different hue.
     return Image.fromarray(np.clip(rgb, 0, 255).astype(np.uint8))
+
+
+class ToneComparisonTests(unittest.TestCase):
+    def test_simulate_16_uses_only_panel_levels_and_keeps_midtones(self):
+        ramp = Image.fromarray(np.tile(np.arange(256, dtype=np.uint8), (8, 1)))
+        for dither in (False, True):
+            result = np.asarray(simulate_16(ramp, dither))
+            self.assertEqual(set(np.unique(result) % 17), {0})
+            self.assertGreater(len(np.unique(result)), 12)
+        self.assertAlmostEqual(float(np.asarray(simulate_16(Image.new('L', (8, 8), 128), False)).mean()), 136, delta=17)
+
+    def test_adaptive_tone_lifts_dark_and_tames_bright_frames(self):
+        rng = np.random.default_rng(1)
+        dark = Image.fromarray((rng.random((60, 80, 3)) ** 3 * 255).astype(np.uint8))  # Mostly shadow, long bright tail.
+        bright = Image.fromarray((150 + rng.random((60, 80, 3)) * 90).astype(np.uint8))
+        lifted, g_dark = adaptive_tone(dark)
+        toned, g_bright = adaptive_tone(bright)
+        self.assertGreater(g_dark, 1.2)
+        self.assertLess(g_bright, 1.0)
+        self.assertEqual(lifted.mode, 'RGB')
+        self.assertLess(level_stats(lifted)['dark_share'], level_stats(dark)['dark_share'])
+
+    def test_adaptive_tone_does_not_blacken_a_flat_frame(self):
+        flat, gamma = adaptive_tone(Image.new('RGB', (32, 32), (60, 60, 60)))
+        self.assertGreater(np.asarray(flat).min(), 0)
+        self.assertLessEqual(gamma, 1.5)
+
+    def test_tone_comparison_sheet_and_report(self):
+        sheet, report = tone_comparison(lamp_lit_seabed(), size=(300, 225), panel=(100, 75))
+        self.assertEqual((sheet.mode, sheet.size), ('L', (300, 95)))
+        self.assertEqual(len(report), 3)
+        self.assertTrue(all({'dark_share', 'bright_share', 'levels_used'} <= set(r) for r in report))
 
 
 class ToneTests(unittest.TestCase):
