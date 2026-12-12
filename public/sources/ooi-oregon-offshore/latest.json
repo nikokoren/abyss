@@ -1,0 +1,209 @@
+{
+  "source_id": "ooi-oregon-offshore",
+  "source_name": "Oregon Offshore \u00b7 seafloor",
+  "source_type": "periodic_snapshot",
+  "description": "OOI still camera at Oregon Offshore benthic platform; periodic snapshots, not live.",
+  "recorded_at": "2026-12-12T00:16:16+00:00",
+  "location": "Oregon Offshore benthic platform",
+  "location_label": "Oregon Offshore",
+  "depth_m": 582,
+  "depth_label": "~580 m",
+  "depth_status": "preliminary",
+  "depth_evidence": "https://github.com/ooi-integration/asset-management/blob/c294b195630a9df5f1b90dac9e8ab1ef6f8effb1/deployment/CE04OSBP_Deploy.csv",
+  "frame_seconds": 0,
+  "captured_at": "2026-12-12T00:16:16+00:00",
+  "extracted_at": "2026-12-12T02:40:38.594976+00:00",
+  "processed_at": "2026-12-12T02:40:47.219534+00:00",
+  "published_at": "2026-12-12T02:40:47.219539+00:00",
+  "original_url": "https://rawdata.oceanobservatories.org/files/CE04OSBP/LV01C/CAMDSB106/2026/12/12/CAMDSB106_10.33.9.6_20261212T001616_UTC.jpg",
+  "attribution": "Ocean Observatories Initiative / Woods Hole Oceanographic Institution OOI Program Office / University of Washington; supported by the U.S. National Science Foundation, Cooperative Agreement 2244833",
+  "attribution_url": "https://oceanobservatories.org/how-to-use-acknowledge-and-cite-data/",
+  "attribution_embedded": true,
+  "license": "OOI User Terms and Conditions v2-00 (attribution required)",
+  "license_url": "https://oceanobservatories.org/wp-content/uploads/2022/12/1102-00020_Data_User_Terms_Conditions_OOI_2019-01-02_Ver_2-00.pdf",
+  "acknowledgment": "This material is based upon work supported by the Ocean Observatories Initiative (OOI), a major facility fully funded by the US National Science Foundation under Cooperative Agreement No. 2244833, and the Woods Hole Oceanographic Institution OOI Program Office.",
+  "data_doi": "https://doi.org/10.58046/OOI-CE04OSBP",
+  "rights_review_url": "https://github.com/nikokoren/abyss/blob/main/docs/additional-cameras.md",
+  "timestamp_basis": "explicit_utc_filename",
+  "processing_note": "Full-resolution color photo for TRMNL, with native theme-aware credit. Downloadable still has a separate credit band. TRMNL resizes and dithers for the device.",
+  "preference": {
+    "model_id": "df11ad7262a55de40a494f67a77217f84a814484b2342dc4ce6a301f34295ee9",
+    "status": "active",
+    "error": null
+  },
+  "selection_score": 0.3028845,
+  "width": 5344,
+  "height": 4155,
+  "source_width": 5344,
+  "source_height": 4008,
+  "color_mode": "RGB",
+  "method": "native",
+  "quality": {
+    "score": 0.504341,
+    "base_score": 0.611841,
+    "brightness": 0.4416710707720588,
+    "clipped": 0.0,
+    "sharpness": 0.05106366937046027,
+    "contrast": 0.8353609216256194,
+    "similarity": 0.984375,
+    "fingerprint": "1111011000000000110111100000000011111100000000001111111000000000111111100000000011111100000000001111111000000000111111100000000011111111000000001111111000000000111111100000000011111111000000001111111100000000111111110000000011111110000000001111111000000000"
+  },
+  "selection_reason": "Best readable recent snapshot or video frame using quality, novelty and any active personal preference model",
+  "diagnostics": {
+    "search_mode": "ranked",
+    "strategy": "recent_snapshots",
+    "framing": {
+      "guide_id": null,
+      "status": "disabled",
+      "error": null
+    },
+    "preference": {
+      "model_id": "df11ad7262a55de40a494f67a77217f84a814484b2342dc4ce6a301f34295ee9",
+      "status": "active",
+      "error": null
+    },
+    "recordings_considered": 2,
+    "candidates_extracted": 2,
+    "coarse_extracted": 2,
+    "images_extracted": 2,
+    "fine_extracted": 0,
+    "bytes_downloaded": 18621533,
+    "byte_budget": 50331648,
+    "upstream_requests": 2,
+    "search_complete": true,
+    "budget_exhausted": false,
+    "elapsed_seconds": 10.464,
+    "recordings": [
+      {
+        "recording": {
+          "url": "https://rawdata.oceanobservatories.org/files/CE04OSBP/LV01C/CAMDSB106/2026/12/12/CAMDSB106_10.33.9.6_20261212T001616_UTC.jpg",
+          "recorded_at": "2026-12-12T00:16:16+00:00",
+          "media_type": "image"
+        },
+        "complete": true,
+        "duration_seconds": null,
+        "codec": "JPEG",
+        "coarse_requested": 1,
+        "coarse_extracted": 1,
+        "fine_requested": 0,
+        "fine_extracted": 0,
+        "bytes_downloaded": 9277189,
+        "upstream_requests": 1,
+        "errors": [],
+        "decoded_size": [
+          5344,
+          4008
+        ],
+        "original_size": [
+          5344,
+          4008
+        ],
+        "recording_bytes": null
+      },
+      {
+        "recording": {
+          "url": "https://rawdata.oceanobservatories.org/files/CE04OSBP/LV01C/CAMDSB106/2026/12/12/CAMDSB106_10.33.9.6_20261212T001611_UTC.jpg",
+          "recorded_at": "2026-12-12T00:16:11+00:00",
+          "media_type": "image"
+        },
+        "complete": true,
+        "duration_seconds": null,
+        "codec": "JPEG",
+        "coarse_requested": 1,
+        "coarse_extracted": 1,
+        "fine_requested": 0,
+        "fine_extracted": 0,
+        "bytes_downloaded": 9344344,
+        "upstream_requests": 1,
+        "errors": [],
+        "decoded_size": [
+          5344,
+          4008
+        ],
+        "original_size": [
+          5344,
+          4008
+        ],
+        "recording_bytes": null
+      }
+    ],
+    "candidate_scores": [
+      {
+        "recording_url": "https://rawdata.oceanobservatories.org/files/CE04OSBP/LV01C/CAMDSB106/2026/12/12/CAMDSB106_10.33.9.6_20261212T001616_UTC.jpg",
+        "frame_seconds": 0,
+        "stage": "snapshot",
+        "selection_score": 0.3028845,
+        "preference_score": 0.05666,
+        "score": 0.504341,
+        "base_score": 0.611841,
+        "brightness": 0.4416710707720588,
+        "clipped": 0.0,
+        "sharpness": 0.05106366937046027,
+        "contrast": 0.8353609216256194,
+        "similarity": 0.984375,
+        "fingerprint": "1111011000000000110111100000000011111100000000001111111000000000111111100000000011111100000000001111111000000000111111100000000011111111000000001111111000000000111111100000000011111111000000001111111100000000111111110000000011111110000000001111111000000000"
+      },
+      {
+        "recording_url": "https://rawdata.oceanobservatories.org/files/CE04OSBP/LV01C/CAMDSB106/2026/12/12/CAMDSB106_10.33.9.6_20261212T001611_UTC.jpg",
+        "frame_seconds": 0,
+        "stage": "snapshot",
+        "selection_score": 0.2984969,
+        "preference_score": 0.0554409,
+        "score": 0.497361,
+        "base_score": 0.607986,
+        "brightness": 0.43543504901960794,
+        "clipped": 0.0,
+        "sharpness": 0.0508110422349815,
+        "contrast": 0.8302177814661823,
+        "similarity": 0.98828125,
+        "fingerprint": "1110111000000000111111100000000011111100000000001111111000000000111111100000000011111110000000001111111000000000111111100000000011111111000000001111111000000000111111100000000011111111000000001111111100000000111111110000000011111110000000001111111000000000"
+      }
+    ],
+    "session_winners": [
+      {
+        "recording_url": "https://rawdata.oceanobservatories.org/files/CE04OSBP/LV01C/CAMDSB106/2026/12/12/CAMDSB106_10.33.9.6_20261212T001616_UTC.jpg",
+        "frame_seconds": 0,
+        "quality_score": 0.504341,
+        "selection_score": 0.3028845,
+        "accepted": true
+      },
+      {
+        "recording_url": "https://rawdata.oceanobservatories.org/files/CE04OSBP/LV01C/CAMDSB106/2026/12/12/CAMDSB106_10.33.9.6_20261212T001611_UTC.jpg",
+        "frame_seconds": 0,
+        "quality_score": 0.497361,
+        "selection_score": 0.2984969,
+        "accepted": true
+      }
+    ]
+  },
+  "fixture": false,
+  "selection_context": {
+    "model_id": "df11ad7262a55de40a494f67a77217f84a814484b2342dc4ce6a301f34295ee9",
+    "profile": "ef2e7e24531efd43ed14a6f45efca9b5db382e9ac287f8de735140b704d0dd22"
+  },
+  "display_tone": {
+    "revision": 3,
+    "depths": [
+      "2bit",
+      "4bit"
+    ],
+    "note": "Device-only grayscale tone mapping per screen depth; TRMNL still resizes and dithers."
+  },
+  "image_url": "https://nikokoren.github.io/abyss/sources/ooi-oregon-offshore/924908fd938d58abfdf3.png",
+  "image_sha256": "924908fd938d58abfdf3a04b0341de1b0cce995a6c22d6a7688cb5c7b4098674",
+  "image_bytes": 47741434,
+  "display_image_url": "https://nikokoren.github.io/abyss/sources/ooi-oregon-offshore/5bbdc85def8cf372b461.png",
+  "display_image_sha256": "5bbdc85def8cf372b461f0ca82ec1e2649e01857e56e0f329b235a8f41f3228f",
+  "display_image_bytes": 47703282,
+  "display_attribution_embedded": false,
+  "display_credit": "Data: OOI / WHOI OOI Program Office / UW | Supported by U.S. NSF 2244833",
+  "display_image_2bit_url": "https://nikokoren.github.io/abyss/sources/ooi-oregon-offshore/946328f04a632b402c55.png",
+  "display_image_2bit_sha256": "946328f04a632b402c55da15618a54ee37eb3bc6d02f7a42c9dec8d8c2cd9225",
+  "display_image_2bit_bytes": 18121816,
+  "display_image_4bit_url": "https://nikokoren.github.io/abyss/sources/ooi-oregon-offshore/128dc7fe5959b682357a.png",
+  "display_image_4bit_sha256": "128dc7fe5959b682357abf74ea3c9842d32936a2ef866b3fe4b9fd18a86f4e68",
+  "display_image_4bit_bytes": 16595235,
+  "view_url": "https://nikokoren.github.io/abyss/i/3e6896a1e74768ce61dd.html",
+  "qr_code_url": "https://nikokoren.github.io/abyss/i/3e6896a1e74768ce61dd.png",
+  "preview_url": "https://nikokoren.github.io/abyss/i/3e6896a1e74768ce61dd-preview.jpg"
+}
