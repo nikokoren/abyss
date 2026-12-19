@@ -1,0 +1,853 @@
+{
+  "checked_at": "2026-12-19T09:29:17.626257+00:00",
+  "sources": {
+    "ooi-axial": {
+      "registry_status": "validated",
+      "last_checked_at": "2026-12-19T09:28:00.873480+00:00",
+      "diagnostics": {
+        "search_mode": "coverage",
+        "strategy": "coarse_to_fine",
+        "framing": {
+          "guide_id": "dbdf73c17a9334dc2d5de767b11259dcb64f3cd98c1150d95fb46160d30c8ce6",
+          "status": "active",
+          "error": null
+        },
+        "preference": {
+          "model_id": "df11ad7262a55de40a494f67a77217f84a814484b2342dc4ce6a301f34295ee9",
+          "status": "active",
+          "error": null
+        },
+        "recordings_considered": 2,
+        "candidates_extracted": 18,
+        "coarse_extracted": 18,
+        "images_extracted": 0,
+        "fine_extracted": 0,
+        "bytes_downloaded": 49107520,
+        "byte_budget": 100663296,
+        "upstream_requests": 190,
+        "search_complete": true,
+        "budget_exhausted": false,
+        "elapsed_seconds": 22.729,
+        "recordings": [
+          {
+            "recording": {
+              "url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2026/12/19/CAMHDA301-20261219T061500.mp4",
+              "recorded_at": "2026-12-19T06:15:00+00:00"
+            },
+            "complete": true,
+            "duration_seconds": 893.4926,
+            "codec": "h264",
+            "coarse_requested": 9,
+            "coarse_extracted": 9,
+            "fine_requested": 0,
+            "fine_extracted": 0,
+            "bytes_downloaded": 25077872,
+            "upstream_requests": 97,
+            "errors": [],
+            "decoded_size": null,
+            "original_size": null,
+            "recording_bytes": 949397615
+          },
+          {
+            "recording": {
+              "url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2026/12/17/CAMHDA301-20261217T121500.mp4",
+              "recorded_at": "2026-12-17T12:15:00+00:00"
+            },
+            "complete": true,
+            "duration_seconds": 893.4926,
+            "codec": "h264",
+            "coarse_requested": 9,
+            "coarse_extracted": 9,
+            "fine_requested": 0,
+            "fine_extracted": 0,
+            "bytes_downloaded": 24029648,
+            "upstream_requests": 93,
+            "errors": [],
+            "decoded_size": null,
+            "original_size": null,
+            "recording_bytes": 949397967
+          }
+        ],
+        "candidate_scores": [
+          {
+            "recording_url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2026/12/19/CAMHDA301-20261219T061500.mp4",
+            "frame_seconds": 17.869852,
+            "stage": "coarse",
+            "selection_score": 0.5600241,
+            "preference_score": 0.2057166,
+            "base_selection_score": 0.5600241,
+            "framing_score": 0.0,
+            "framing_bonus": 0.0,
+            "score": 0.849912,
+            "base_score": 0.849912,
+            "brightness": 0.3775248927696079,
+            "clipped": 0.0003662109375,
+            "sharpness": 1,
+            "contrast": 0.6268232031510277,
+            "similarity": 0.59765625,
+            "fingerprint": "1110100101011000111010010101100001101001010011000110011101110110110000111101011011001001110111101100011011111110110000101010001010011010011010001101101001011001110110001100101011100000011011011010000001101100000010001110111000101000111001100010000011110111"
+          },
+          {
+            "recording_url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2026/12/19/CAMHDA301-20261219T061500.mp4",
+            "frame_seconds": 125.08896399999999,
+            "stage": "coarse",
+            "selection_score": 0.0238391,
+            "preference_score": 0.0529759,
+            "base_selection_score": 0.0238391,
+            "framing_score": 0.1960305,
+            "framing_bonus": 0,
+            "score": 0,
+            "base_score": 0,
+            "brightness": 0.16469563802083334,
+            "clipped": 0.0,
+            "sharpness": 0.004578478126682502,
+            "contrast": 0.027236636971603424,
+            "similarity": 0.64453125,
+            "fingerprint": "1010000000000000010010000000000010010000000000001010001000000000010010000000000001001000000000000101000000000000011000000000000001100000100000001001000010000000101000100000000001010001000000000101000000000000110010000000000010100101000000001110010010000000"
+          },
+          {
+            "recording_url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2026/12/19/CAMHDA301-20261219T061500.mp4",
+            "frame_seconds": 232.30807600000003,
+            "stage": "coarse",
+            "selection_score": 0.5116224,
+            "preference_score": 0.2020253,
+            "base_selection_score": 0.5116224,
+            "framing_score": 0.0,
+            "framing_bonus": 0.0,
+            "score": 0.764929,
+            "base_score": 0.764929,
+            "brightness": 0.45448835784313724,
+            "clipped": 0.0,
+            "sharpness": 0.5941715684355926,
+            "contrast": 0.5847945036828148,
+            "similarity": 0.5234375,
+            "fingerprint": "1110111010100111101110101010011010111000100101101111101011001111110100101101111011000011100111011001001110001101110000111000101010100011100010100010001100011010010100110011001101010011001100011100100101110011011010010110000101101101001100010110110101101001"
+          },
+          {
+            "recording_url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2026/12/19/CAMHDA301-20261219T061500.mp4",
+            "frame_seconds": 339.527188,
+            "stage": "coarse",
+            "selection_score": 0.6112354,
+            "preference_score": 0.2816025,
+            "base_selection_score": 0.6112354,
+            "framing_score": 0.0,
+            "framing_bonus": 0.0,
+            "score": 0.880935,
+            "base_score": 0.880935,
+            "brightness": 0.46230152803308827,
+            "clipped": 0.0,
+            "sharpness": 1,
+            "contrast": 0.5628244982230786,
+            "similarity": 0.55859375,
+            "fingerprint": "1101101001110100111001100100101011001110110010101011101001001101101111000100110010110100010010101011010010000100111101011000000001011110010101010100011100000100010001110010100110100011001000110010011110000011000001011101000100010100110100110101000111110000"
+          },
+          {
+            "recording_url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2026/12/19/CAMHDA301-20261219T061500.mp4",
+            "frame_seconds": 446.7463,
+            "stage": "coarse",
+            "selection_score": 0.6181628,
+            "preference_score": 0.2852781,
+            "base_selection_score": 0.6181628,
+            "framing_score": 0.0,
+            "framing_bonus": 0.0,
+            "score": 0.890523,
+            "base_score": 0.890523,
+            "brightness": 0.480530024509804,
+            "clipped": 0.0,
+            "sharpness": 0.9960814317538136,
+            "contrast": 0.6021160232013106,
+            "similarity": 0.56640625,
+            "fingerprint": "0111000011000101011011001100011101101010100000010111101000010111001001000100101101111100011010111010100001100110001010100110101111001000011111010100110001110100110010000110000111101000001011101111001011101110010100101110011001011010010010100101101011011001"
+          },
+          {
+            "recording_url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2026/12/19/CAMHDA301-20261219T061500.mp4",
+            "frame_seconds": 553.965412,
+            "stage": "coarse",
+            "selection_score": 0.3089147,
+            "preference_score": 0.0718485,
+            "base_selection_score": 0.3089147,
+            "framing_score": 0.0,
+            "framing_bonus": 0.0,
+            "score": 0.502878,
+            "base_score": 0.502878,
+            "brightness": 0.42323615579044116,
+            "clipped": 0.0,
+            "sharpness": 0.008316592090222173,
+            "contrast": 0.4755235102288968,
+            "similarity": 0.57421875,
+            "fingerprint": "0100011011100000011001111000000001100111110110001110011111110000111000011110000011000001111000001001100011110001101101011110000100110111111000000010011111000000011001111110000101100111111000110110011111000011010011111110001101001111111001110110111111001101"
+          },
+          {
+            "recording_url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2026/12/19/CAMHDA301-20261219T061500.mp4",
+            "frame_seconds": 661.184524,
+            "stage": "coarse",
+            "selection_score": 0.5951361,
+            "preference_score": 0.2243477,
+            "base_selection_score": 0.5571848,
+            "framing_score": 0.2108403,
+            "framing_bonus": 0.0379513,
+            "score": 0.829506,
+            "base_score": 0.890131,
+            "brightness": 0.43709434359681365,
+            "clipped": 0.0048828125,
+            "sharpness": 1,
+            "contrast": 0.628699992582665,
+            "similarity": 0.92578125,
+            "fingerprint": "1000011100110010101001001011001010000110101100101000011100110011100001011000101110000101111010101001011101100011100011110110011010001111011110101100110001111000111010001101100111010010111111001011000010110110010101011011101001110010011011000111011011001100"
+          },
+          {
+            "recording_url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2026/12/19/CAMHDA301-20261219T061500.mp4",
+            "frame_seconds": 768.403636,
+            "stage": "coarse",
+            "selection_score": 0.642891,
+            "preference_score": 0.2238177,
+            "base_selection_score": 0.5346757,
+            "framing_score": 0.6011961,
+            "framing_bonus": 0.1082153,
+            "score": 0.789014,
+            "base_score": 0.852764,
+            "brightness": 0.2924658203125,
+            "clipped": 0.0045166015625,
+            "sharpness": 1,
+            "contrast": 0.8925731015768791,
+            "similarity": 0.9296875,
+            "fingerprint": "1110000000000000111101001000000001110100100000001010010010000000101101110000000000110111000000000001111100000000010011100000000001100111000000001101011000010000110110111000000011011011100000101001111110000010011100101000010011100011100011001010111110000000"
+          },
+          {
+            "recording_url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2026/12/19/CAMHDA301-20261219T061500.mp4",
+            "frame_seconds": 875.622748,
+            "stage": "coarse",
+            "selection_score": 0.0340524,
+            "preference_score": 0.0756721,
+            "base_selection_score": 0.0340524,
+            "framing_score": 0.7264559,
+            "framing_bonus": 0,
+            "score": 0,
+            "base_score": 0,
+            "brightness": 0.0,
+            "clipped": 1.0,
+            "sharpness": 0.0,
+            "contrast": 0.0,
+            "similarity": 0.65234375,
+            "fingerprint": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+          },
+          {
+            "recording_url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2026/12/17/CAMHDA301-20261217T121500.mp4",
+            "frame_seconds": 17.869852,
+            "stage": "coarse",
+            "selection_score": 0.5782217,
+            "preference_score": 0.2198706,
+            "base_selection_score": 0.5782217,
+            "framing_score": 0.0,
+            "framing_bonus": 0.0,
+            "score": 0.871418,
+            "base_score": 0.871418,
+            "brightness": 0.3690553193933824,
+            "clipped": 0.0005126953125,
+            "sharpness": 1,
+            "contrast": 0.6438798982022338,
+            "similarity": 0.57421875,
+            "fingerprint": "1110100110011000111010010101110001100011010011000110011001111110110000110111011011001010110110100100011011110010110000101010011010011010011000001101101101011001110110001100101011100010011011011100000001101100100010001010110000111000111001110111000011111101"
+          },
+          {
+            "recording_url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2026/12/17/CAMHDA301-20261217T121500.mp4",
+            "frame_seconds": 125.08896399999999,
+            "stage": "coarse",
+            "selection_score": 0.0241942,
+            "preference_score": 0.0537649,
+            "base_selection_score": 0.0241942,
+            "framing_score": 0.0915534,
+            "framing_bonus": 0,
+            "score": 0,
+            "base_score": 0,
+            "brightness": 0.15460956648284313,
+            "clipped": 0.0,
+            "sharpness": 0.005407322877457188,
+            "contrast": 0.033940927627364594,
+            "similarity": 0.64453125,
+            "fingerprint": "1100000010000000110000000000000001100010000000001110001000000000010010000000000000011000100000001001000000000000011100000000000000111000000000000011010000000000101101000100000000111010001000000010100000100000101000100011000010100010000100001110001000000000"
+          },
+          {
+            "recording_url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2026/12/17/CAMHDA301-20261217T121500.mp4",
+            "frame_seconds": 232.30807600000003,
+            "stage": "coarse",
+            "selection_score": 0.5092388,
+            "preference_score": 0.2050617,
+            "base_selection_score": 0.5092388,
+            "framing_score": 0.0,
+            "framing_bonus": 0.0,
+            "score": 0.758111,
+            "base_score": 0.758111,
+            "brightness": 0.42829187729779417,
+            "clipped": 0.0,
+            "sharpness": 0.5910107934671867,
+            "contrast": 0.6083198521629178,
+            "similarity": 0.56640625,
+            "fingerprint": "0101100101100011011110000011111001101010010111101110011011001100111001001001111010001001100011001100001110011100110000110101101001100111000110011000001100011000101111100011000110100101111001010100110011100001011110010110000101101101011100010110110100111001"
+          },
+          {
+            "recording_url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2026/12/17/CAMHDA301-20261217T121500.mp4",
+            "frame_seconds": 339.527188,
+            "stage": "coarse",
+            "selection_score": 0.422548,
+            "preference_score": 0.1425541,
+            "base_selection_score": 0.422548,
+            "framing_score": 0.0,
+            "framing_bonus": 0.0,
+            "score": 0.651634,
+            "base_score": 0.651634,
+            "brightness": 0.4781716260723039,
+            "clipped": 0.0,
+            "sharpness": 0.2633363275856808,
+            "contrast": 0.5100277206234239,
+            "similarity": 0.56640625,
+            "fingerprint": "1111010010010001111101100001110011110010000100101101101000001001110110100000110110111110011011011111001001001100110100100000100100001011001101010010101100010100101011110001010011101101001001011000110100110001100111000101000110111000011000001011000100110000"
+          },
+          {
+            "recording_url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2026/12/17/CAMHDA301-20261217T121500.mp4",
+            "frame_seconds": 446.7463,
+            "stage": "coarse",
+            "selection_score": 0.5987087,
+            "preference_score": 0.270703,
+            "base_selection_score": 0.5987087,
+            "framing_score": 0.0,
+            "framing_bonus": 0.0,
+            "score": 0.867077,
+            "base_score": 0.867077,
+            "brightness": 0.4784802006740196,
+            "clipped": 0.0,
+            "sharpness": 0.8962078860731054,
+            "contrast": 0.6142159681953954,
+            "similarity": 0.55078125,
+            "fingerprint": "0110010100110011011000111001011111011011110001100111100101100010011101110100101001100011010001111101010100000100101101000111110000111100110001100011001011000111101010001101010111101000110001100101000110001110010100011000100011011010100110101101101001010010"
+          },
+          {
+            "recording_url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2026/12/17/CAMHDA301-20261217T121500.mp4",
+            "frame_seconds": 553.965412,
+            "stage": "coarse",
+            "selection_score": 0.5033424,
+            "preference_score": 0.1718689,
+            "base_selection_score": 0.5033424,
+            "framing_score": 0.0,
+            "framing_bonus": 0.0,
+            "score": 0.774548,
+            "base_score": 0.774548,
+            "brightness": 0.39200367647058826,
+            "clipped": 0.004150390625,
+            "sharpness": 0.5242065759766388,
+            "contrast": 0.8581976910856924,
+            "similarity": 0.5859375,
+            "fingerprint": "0010001011001101001000110010000110110110001101011011011110100100111000011110100011000001111010001100010011100000110101111101000000010011101100000001001011100001010101110110011100110111110000100001111110100110100001111011011000100111110110000011011011001010"
+          },
+          {
+            "recording_url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2026/12/17/CAMHDA301-20261217T121500.mp4",
+            "frame_seconds": 661.184524,
+            "stage": "coarse",
+            "selection_score": 0.6788123,
+            "preference_score": 0.2495819,
+            "base_selection_score": 0.5802343,
+            "framing_score": 0.5476557,
+            "framing_bonus": 0.098578,
+            "score": 0.850768,
+            "base_score": 0.886393,
+            "brightness": 0.4189751838235294,
+            "clipped": 0.0037109375,
+            "sharpness": 1,
+            "contrast": 0.6309621425604859,
+            "similarity": 0.89453125,
+            "fingerprint": "1000010100110010001001001011001000100110101100101000011100110010100001011000101010010101011010111001010001100011100011110110011010001111010110101110110011011010111010001101100111110010110111001111001010110110010100001011110001010010111011000101011011011100"
+          },
+          {
+            "recording_url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2026/12/17/CAMHDA301-20261217T121500.mp4",
+            "frame_seconds": 768.403636,
+            "stage": "coarse",
+            "selection_score": 0.5625971,
+            "preference_score": 0.1097886,
+            "base_selection_score": 0.3825971,
+            "framing_score": 1.0,
+            "framing_bonus": 0.18,
+            "score": 0.605804,
+            "base_score": 0.605804,
+            "brightness": 0.3135834099264706,
+            "clipped": 0.00078125,
+            "sharpness": 0.2001586093063783,
+            "contrast": 0.7963359548348353,
+            "similarity": 0.8125,
+            "fingerprint": "1110000000000000111101001010000001111100101011001010010010001100001001110000111000100111000111100001111100011100010010101001110001100110000111000111011010011100010100111000100001010011100010100000011110011110001100111000110000100111100011001010011110000000"
+          },
+          {
+            "recording_url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2026/12/17/CAMHDA301-20261217T121500.mp4",
+            "frame_seconds": 875.622748,
+            "stage": "coarse",
+            "selection_score": 0.0340524,
+            "preference_score": 0.0756721,
+            "base_selection_score": 0.0340524,
+            "framing_score": 0.7264559,
+            "framing_bonus": 0,
+            "score": 0,
+            "base_score": 0,
+            "brightness": 0.0,
+            "clipped": 1.0,
+            "sharpness": 0.0,
+            "contrast": 0.0,
+            "similarity": 0.65234375,
+            "fingerprint": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+          }
+        ],
+        "session_winners": [
+          {
+            "recording_url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2026/12/19/CAMHDA301-20261219T061500.mp4",
+            "frame_seconds": 768.403636,
+            "quality_score": 0.789014,
+            "selection_score": 0.642891,
+            "accepted": true
+          },
+          {
+            "recording_url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2026/12/17/CAMHDA301-20261217T121500.mp4",
+            "frame_seconds": 768.403636,
+            "quality_score": 0.605804,
+            "selection_score": 0.5625971,
+            "accepted": true
+          },
+          {
+            "recording_url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2026/12/17/CAMHDA301-20261217T121500.mp4",
+            "frame_seconds": 661.184524,
+            "quality_score": 0.850768,
+            "selection_score": 0.6788123,
+            "accepted": true
+          }
+        ]
+      },
+      "last_successful_retrieval": "2026-12-19T09:28:23.833347+00:00",
+      "failures": 0,
+      "last_published_at": "2026-12-18T13:05:32.449408+00:00",
+      "last_result": "published"
+    },
+    "onc-observatories": {
+      "registry_status": "research_only"
+    },
+    "noaa-expeditions": {
+      "registry_status": "research_only"
+    },
+    "mbari-research": {
+      "registry_status": "research_only"
+    },
+    "ooi-oregon-shelf": {
+      "registry_status": "quality_hold"
+    },
+    "ooi-oregon-offshore": {
+      "registry_status": "validated",
+      "last_checked_at": "2026-12-19T09:28:27.304652+00:00",
+      "diagnostics": {
+        "search_mode": "ranked",
+        "strategy": "recent_snapshots",
+        "framing": {
+          "guide_id": null,
+          "status": "disabled",
+          "error": null
+        },
+        "preference": {
+          "model_id": "df11ad7262a55de40a494f67a77217f84a814484b2342dc4ce6a301f34295ee9",
+          "status": "active",
+          "error": null
+        },
+        "recordings_considered": 2,
+        "candidates_extracted": 2,
+        "coarse_extracted": 2,
+        "images_extracted": 2,
+        "fine_extracted": 0,
+        "bytes_downloaded": 18335402,
+        "byte_budget": 50331648,
+        "upstream_requests": 2,
+        "search_complete": true,
+        "budget_exhausted": false,
+        "elapsed_seconds": 9.009,
+        "recordings": [
+          {
+            "recording": {
+              "url": "https://rawdata.oceanobservatories.org/files/CE04OSBP/LV01C/CAMDSB106/2026/12/19/CAMDSB106_10.33.9.6_20261219T081616_UTC.jpg",
+              "recorded_at": "2026-12-19T08:16:16+00:00",
+              "media_type": "image"
+            },
+            "complete": true,
+            "duration_seconds": null,
+            "codec": "JPEG",
+            "coarse_requested": 1,
+            "coarse_extracted": 1,
+            "fine_requested": 0,
+            "fine_extracted": 0,
+            "bytes_downloaded": 9177897,
+            "upstream_requests": 1,
+            "errors": [],
+            "decoded_size": [
+              5344,
+              4008
+            ],
+            "original_size": [
+              5344,
+              4008
+            ],
+            "recording_bytes": null
+          },
+          {
+            "recording": {
+              "url": "https://rawdata.oceanobservatories.org/files/CE04OSBP/LV01C/CAMDSB106/2026/12/19/CAMDSB106_10.33.9.6_20261219T081611_UTC.jpg",
+              "recorded_at": "2026-12-19T08:16:11+00:00",
+              "media_type": "image"
+            },
+            "complete": true,
+            "duration_seconds": null,
+            "codec": "JPEG",
+            "coarse_requested": 1,
+            "coarse_extracted": 1,
+            "fine_requested": 0,
+            "fine_extracted": 0,
+            "bytes_downloaded": 9157505,
+            "upstream_requests": 1,
+            "errors": [],
+            "decoded_size": [
+              5344,
+              4008
+            ],
+            "original_size": [
+              5344,
+              4008
+            ],
+            "recording_bytes": null
+          }
+        ],
+        "candidate_scores": [
+          {
+            "recording_url": "https://rawdata.oceanobservatories.org/files/CE04OSBP/LV01C/CAMDSB106/2026/12/19/CAMDSB106_10.33.9.6_20261219T081616_UTC.jpg",
+            "frame_seconds": 0,
+            "stage": "snapshot",
+            "selection_score": 0.2992115,
+            "preference_score": 0.057734,
+            "score": 0.496784,
+            "base_score": 0.607409,
+            "brightness": 0.4446489162071079,
+            "clipped": 0.0,
+            "sharpness": 0.03818080239506992,
+            "contrast": 0.839648543324681,
+            "similarity": 0.98828125,
+            "fingerprint": "1111101000000000111111000000000011111100000000001111111000000000111111100000000011111110000000001111111000000000111111100000000011111111000000001111111000000000111111100000000011111111000000001111111100000000111111110000000011111111000000001111111100000000"
+          },
+          {
+            "recording_url": "https://rawdata.oceanobservatories.org/files/CE04OSBP/LV01C/CAMDSB106/2026/12/19/CAMDSB106_10.33.9.6_20261219T081611_UTC.jpg",
+            "frame_seconds": 0,
+            "stage": "snapshot",
+            "selection_score": 0.2984979,
+            "preference_score": 0.055773,
+            "score": 0.497091,
+            "base_score": 0.610841,
+            "brightness": 0.44931611902573537,
+            "clipped": 0.0,
+            "sharpness": 0.04128124456911509,
+            "contrast": 0.8420116311846888,
+            "similarity": 0.9921875,
+            "fingerprint": "1111110000000000111110100000000011111100000000001111111000000000111111110000000011111110000000001111111000000000111111100000000011111111000000001111111000000000111111100000000011111111000000001111111100000000111111110000000011111110000000001111111000000000"
+          }
+        ],
+        "session_winners": [
+          {
+            "recording_url": "https://rawdata.oceanobservatories.org/files/CE04OSBP/LV01C/CAMDSB106/2026/12/19/CAMDSB106_10.33.9.6_20261219T081616_UTC.jpg",
+            "frame_seconds": 0,
+            "quality_score": 0.496784,
+            "selection_score": 0.2992115,
+            "accepted": true
+          },
+          {
+            "recording_url": "https://rawdata.oceanobservatories.org/files/CE04OSBP/LV01C/CAMDSB106/2026/12/19/CAMDSB106_10.33.9.6_20261219T081611_UTC.jpg",
+            "frame_seconds": 0,
+            "quality_score": 0.497091,
+            "selection_score": 0.2984979,
+            "accepted": true
+          }
+        ]
+      },
+      "last_successful_retrieval": "2026-12-19T09:28:36.378151+00:00",
+      "failures": 0,
+      "last_published_at": "2026-12-19T09:28:38.814850+00:00",
+      "last_result": "published",
+      "last_error": "No eligible recordings in lookback window (14 directory failures)"
+    },
+    "ooi-slope-water-column": {
+      "registry_status": "quality_hold"
+    },
+    "ooi-hydrate-ridge": {
+      "registry_status": "validated",
+      "last_checked_at": "2026-12-19T09:28:47.674236+00:00",
+      "diagnostics": {
+        "search_mode": "ranked",
+        "strategy": "recent_snapshots",
+        "framing": {
+          "guide_id": null,
+          "status": "disabled",
+          "error": null
+        },
+        "preference": {
+          "model_id": "df11ad7262a55de40a494f67a77217f84a814484b2342dc4ce6a301f34295ee9",
+          "status": "active",
+          "error": null
+        },
+        "recordings_considered": 2,
+        "candidates_extracted": 2,
+        "coarse_extracted": 2,
+        "images_extracted": 2,
+        "fine_extracted": 0,
+        "bytes_downloaded": 7539010,
+        "byte_budget": 50331648,
+        "upstream_requests": 2,
+        "search_complete": true,
+        "budget_exhausted": false,
+        "elapsed_seconds": 10.418,
+        "recordings": [
+          {
+            "recording": {
+              "url": "https://rawdata.oceanobservatories.org/files/RS01SUM2/MJ01B/CAMDSB103/2026/12/19/CAMDSB103_10.33.7.5_20261219T084606_UTC.jpg",
+              "recorded_at": "2026-12-19T08:46:06+00:00",
+              "media_type": "image"
+            },
+            "complete": true,
+            "duration_seconds": null,
+            "codec": "JPEG",
+            "coarse_requested": 1,
+            "coarse_extracted": 1,
+            "fine_requested": 0,
+            "fine_extracted": 0,
+            "bytes_downloaded": 3804976,
+            "upstream_requests": 1,
+            "errors": [],
+            "decoded_size": [
+              5344,
+              4008
+            ],
+            "original_size": [
+              5344,
+              4008
+            ],
+            "recording_bytes": null
+          },
+          {
+            "recording": {
+              "url": "https://rawdata.oceanobservatories.org/files/RS01SUM2/MJ01B/CAMDSB103/2026/12/19/CAMDSB103_10.33.7.5_20261219T084601_UTC.jpg",
+              "recorded_at": "2026-12-19T08:46:01+00:00",
+              "media_type": "image"
+            },
+            "complete": true,
+            "duration_seconds": null,
+            "codec": "JPEG",
+            "coarse_requested": 1,
+            "coarse_extracted": 1,
+            "fine_requested": 0,
+            "fine_extracted": 0,
+            "bytes_downloaded": 3734034,
+            "upstream_requests": 1,
+            "errors": [],
+            "decoded_size": [
+              5344,
+              4008
+            ],
+            "original_size": [
+              5344,
+              4008
+            ],
+            "recording_bytes": null
+          }
+        ],
+        "candidate_scores": [
+          {
+            "recording_url": "https://rawdata.oceanobservatories.org/files/RS01SUM2/MJ01B/CAMDSB103/2026/12/19/CAMDSB103_10.33.7.5_20261219T084606_UTC.jpg",
+            "frame_seconds": 0,
+            "stage": "snapshot",
+            "selection_score": 0.0301641,
+            "preference_score": 0.0670313,
+            "score": 0,
+            "base_score": 0,
+            "brightness": 0.013099245557598038,
+            "clipped": 0.8177490234375,
+            "sharpness": 0.001961891751514952,
+            "contrast": 0.04946692062223936,
+            "similarity": 0.65234375,
+            "fingerprint": "0010010100000000010101000000000010110110000000001011111000000000011111100000000001111111000000001111111100000000111111110000000001111111000000000111110100000000111111010000000001111110000000000111101000000000010110100000000000101001000000000001010000000000"
+          },
+          {
+            "recording_url": "https://rawdata.oceanobservatories.org/files/RS01SUM2/MJ01B/CAMDSB103/2026/12/19/CAMDSB103_10.33.7.5_20261219T084601_UTC.jpg",
+            "frame_seconds": 0,
+            "stage": "snapshot",
+            "selection_score": 0.0302396,
+            "preference_score": 0.0671992,
+            "score": 0,
+            "base_score": 0,
+            "brightness": 0.012686982996323528,
+            "clipped": 0.824267578125,
+            "sharpness": 0.001873109277074182,
+            "contrast": 0.048653010599077895,
+            "similarity": 0.6640625,
+            "fingerprint": "0010010000000000010101000000000001110110000000001011111000000000101111100000000001111111000000000111111100000000011111110000000001111110000000000111111100000000111111100000000001111110000000000111011000000000010110100000000000101001000000000001001000000000"
+          }
+        ],
+        "session_winners": [
+          {
+            "recording_url": "https://rawdata.oceanobservatories.org/files/RS01SUM2/MJ01B/CAMDSB103/2026/12/19/CAMDSB103_10.33.7.5_20261219T084606_UTC.jpg",
+            "frame_seconds": 0,
+            "quality_score": 0,
+            "selection_score": 0.0301641,
+            "accepted": false
+          },
+          {
+            "recording_url": "https://rawdata.oceanobservatories.org/files/RS01SUM2/MJ01B/CAMDSB103/2026/12/19/CAMDSB103_10.33.7.5_20261219T084601_UTC.jpg",
+            "frame_seconds": 0,
+            "quality_score": 0,
+            "selection_score": 0.0302396,
+            "accepted": false
+          }
+        ]
+      },
+      "last_successful_retrieval": "2026-12-19T09:28:58.150580+00:00",
+      "failures": 0,
+      "last_published_at": "2026-10-29T13:23:02.745550+00:00",
+      "last_result": "no acceptable candidates; retained last good image",
+      "last_error": "No eligible recordings in lookback window (14 directory failures)"
+    },
+    "ooi-axial-water-column": {
+      "registry_status": "quality_hold"
+    },
+    "ooi-international-district": {
+      "registry_status": "validated",
+      "last_checked_at": "2026-12-19T09:28:58.153960+00:00",
+      "diagnostics": {
+        "search_mode": "ranked",
+        "strategy": "recent_snapshots",
+        "framing": {
+          "guide_id": null,
+          "status": "disabled",
+          "error": null
+        },
+        "preference": {
+          "model_id": "df11ad7262a55de40a494f67a77217f84a814484b2342dc4ce6a301f34295ee9",
+          "status": "active",
+          "error": null
+        },
+        "recordings_considered": 2,
+        "candidates_extracted": 2,
+        "coarse_extracted": 2,
+        "images_extracted": 2,
+        "fine_extracted": 0,
+        "bytes_downloaded": 39797409,
+        "byte_budget": 50331648,
+        "upstream_requests": 2,
+        "search_complete": true,
+        "budget_exhausted": false,
+        "elapsed_seconds": 9.775,
+        "recordings": [
+          {
+            "recording": {
+              "url": "https://rawdata.oceanobservatories.org/files/RS03INT1/MJ03C/CAMDSB303/2026/12/19/CAMDSB303_10.31.8.5_20261219T074618_UTC.jpg",
+              "recorded_at": "2026-12-19T07:46:18+00:00",
+              "media_type": "image"
+            },
+            "complete": true,
+            "duration_seconds": null,
+            "codec": "JPEG",
+            "coarse_requested": 1,
+            "coarse_extracted": 1,
+            "fine_requested": 0,
+            "fine_extracted": 0,
+            "bytes_downloaded": 19902629,
+            "upstream_requests": 1,
+            "errors": [],
+            "decoded_size": [
+              5344,
+              4008
+            ],
+            "original_size": [
+              5344,
+              4008
+            ],
+            "recording_bytes": null
+          },
+          {
+            "recording": {
+              "url": "https://rawdata.oceanobservatories.org/files/RS03INT1/MJ03C/CAMDSB303/2026/12/19/CAMDSB303_10.31.8.5_20261219T074613_UTC.jpg",
+              "recorded_at": "2026-12-19T07:46:13+00:00",
+              "media_type": "image"
+            },
+            "complete": true,
+            "duration_seconds": null,
+            "codec": "JPEG",
+            "coarse_requested": 1,
+            "coarse_extracted": 1,
+            "fine_requested": 0,
+            "fine_extracted": 0,
+            "bytes_downloaded": 19894780,
+            "upstream_requests": 1,
+            "errors": [],
+            "decoded_size": [
+              5344,
+              4008
+            ],
+            "original_size": [
+              5344,
+              4008
+            ],
+            "recording_bytes": null
+          }
+        ],
+        "candidate_scores": [
+          {
+            "recording_url": "https://rawdata.oceanobservatories.org/files/RS03INT1/MJ03C/CAMDSB303/2026/12/19/CAMDSB303_10.31.8.5_20261219T074618_UTC.jpg",
+            "frame_seconds": 0,
+            "stage": "snapshot",
+            "selection_score": 0.5017364,
+            "preference_score": 0.2165314,
+            "score": 0.735086,
+            "base_score": 0.823836,
+            "brightness": 0.315627010569853,
+            "clipped": 0.08076171875,
+            "sharpness": 1,
+            "contrast": 0.9884781151232123,
+            "similarity": 0.9609375,
+            "fingerprint": "0110110110001000111101110000100011110110000010001111010111110010111111101110010011111000111010001111100101011000111010011101000011100110111000001110010101101000111001010011100110110101101010001111011110010000111011111010010011101110101101001110011000110100"
+          },
+          {
+            "recording_url": "https://rawdata.oceanobservatories.org/files/RS03INT1/MJ03C/CAMDSB303/2026/12/19/CAMDSB303_10.31.8.5_20261219T074613_UTC.jpg",
+            "frame_seconds": 0,
+            "stage": "snapshot",
+            "selection_score": 0.5084257,
+            "preference_score": 0.2198502,
+            "score": 0.744533,
+            "base_score": 0.830158,
+            "brightness": 0.31810125612745094,
+            "clipped": 0.07666015625,
+            "sharpness": 1,
+            "contrast": 0.9941547752995014,
+            "similarity": 0.95703125,
+            "fingerprint": "0110111100001000111101110000100011110110000010001111011111100010111111101110010011111000111010001111100101011000111010011101000011100110111000001110010101101000111001010011100110110101101010001111011110000000111011111010010011101110101101001110011000110100"
+          }
+        ],
+        "session_winners": [
+          {
+            "recording_url": "https://rawdata.oceanobservatories.org/files/RS03INT1/MJ03C/CAMDSB303/2026/12/19/CAMDSB303_10.31.8.5_20261219T074618_UTC.jpg",
+            "frame_seconds": 0,
+            "quality_score": 0.735086,
+            "selection_score": 0.5017364,
+            "accepted": true
+          },
+          {
+            "recording_url": "https://rawdata.oceanobservatories.org/files/RS03INT1/MJ03C/CAMDSB303/2026/12/19/CAMDSB303_10.31.8.5_20261219T074613_UTC.jpg",
+            "frame_seconds": 0,
+            "quality_score": 0.744533,
+            "selection_score": 0.5084257,
+            "accepted": true
+          }
+        ]
+      },
+      "last_successful_retrieval": "2026-12-19T09:29:07.991498+00:00",
+      "failures": 0,
+      "last_published_at": "2026-12-19T09:29:08.870993+00:00",
+      "last_result": "published",
+      "last_error": "No eligible recordings in lookback window (14 directory failures)"
+    }
+  }
+}
