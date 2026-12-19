@@ -1,58 +1,37 @@
 {
   "schema_version": 1,
   "source_id": "ooi-axial",
-  "checked_at": "2026-12-19T00:39:59.347241+00:00",
-  "status": "partial",
+  "checked_at": "2026-12-19T06:27:03.455121+00:00",
+  "status": "observed",
   "timestamp_basis": "Filename parsed as UTC; source timezone not independently confirmed",
   "directory_dates_checked": [
     "2026-12-17",
-    "2026-12-18"
+    "2026-12-18",
+    "2026-12-19"
   ],
-  "directory_errors": [
-    {
-      "date": "2026-12-19",
-      "category": "upstream_http_error",
-      "error": "HTTP Error 404: Not Found"
-    }
-  ],
-  "recordings_listed": 16,
-  "new_recordings_since_prior_coverage": 1,
-  "baseline_recordings": 0,
+  "directory_errors": [],
+  "recordings_listed": 18,
+  "new_recordings_since_prior_coverage": 0,
+  "baseline_recordings": 2,
   "recording_intervals_seconds": {
-    "samples": 15,
+    "samples": 17,
     "median": 10800.0,
     "minimum": 10800.0,
     "maximum": 10800.0,
     "common": [
       {
         "seconds": 10800.0,
-        "count": 15
+        "count": 17
       }
     ]
   },
-  "latest_nominal_recording_at": "2026-12-18T21:15:00+00:00",
+  "latest_nominal_recording_at": "2026-12-19T03:15:00+00:00",
   "publication_delay_observations": 121,
-  "new_appearances": [
-    {
-      "url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2026/12/18/CAMHDA301-20261218T211500.mp4",
-      "recorded_at": "2026-12-18T21:15:00+00:00",
-      "first_seen_at": "2026-12-19T00:39:59.114445+00:00",
-      "baseline": false,
-      "appeared_between": [
-        "2026-12-18T20:36:43.416910+00:00",
-        "2026-12-19T00:39:59.114445+00:00"
-      ],
-      "nominal_publication_delay_bounds_seconds": [
-        0,
-        12299.114445
-      ],
-      "last_seen_at": "2026-12-19T00:39:59.114445+00:00"
-    }
-  ],
+  "new_appearances": [],
   "publication_delay_note": "Baseline files have unknown publication time. Delay bounds require prior successful coverage of that date; filename timezone remains an assumption.",
   "environment": "github_actions",
   "tested_commit": "c67be3ac95f988e627d47d6d8454c14105907377",
-  "run_url": "https://github.com/nikokoren/abyss/actions/runs/50419682222",
+  "run_url": "https://github.com/nikokoren/abyss/actions/runs/50454338500",
   "imagery_published": false,
   "rights_status": "not_assessed"
 }
