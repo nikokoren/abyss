@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source_id": "ooi-axial",
-  "checked_at": "2027-01-01T11:24:32.376909+00:00",
+  "checked_at": "2027-01-01T20:00:31.603597+00:00",
   "status": "observed",
   "timestamp_basis": "Filename parsed as UTC; source timezone not independently confirmed",
   "directory_dates_checked": [
@@ -10,18 +10,18 @@
     "2027-01-01"
   ],
   "directory_errors": [],
-  "recordings_listed": 54,
-  "new_recordings_since_prior_coverage": 35,
+  "recordings_listed": 86,
+  "new_recordings_since_prior_coverage": 32,
   "baseline_recordings": 0,
   "recording_intervals_seconds": {
-    "samples": 53,
+    "samples": 85,
     "median": 900.0,
     "minimum": 900.0,
     "maximum": 13500.0,
     "common": [
       {
         "seconds": 900.0,
-        "count": 37
+        "count": 69
       },
       {
         "seconds": 10800.0,
@@ -33,539 +33,494 @@
       }
     ]
   },
-  "latest_nominal_recording_at": "2027-01-01T10:15:00+00:00",
-  "publication_delay_observations": 93,
+  "latest_nominal_recording_at": "2027-01-01T18:15:00+00:00",
+  "publication_delay_observations": 125,
   "new_appearances": [
     {
-      "url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2027/01/01/CAMHDA301-20270101T101500.mp4",
-      "recorded_at": "2027-01-01T10:15:00+00:00",
-      "first_seen_at": "2027-01-01T11:24:32.077774+00:00",
+      "url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2027/01/01/CAMHDA301-20270101T181500.mp4",
+      "recorded_at": "2027-01-01T18:15:00+00:00",
+      "first_seen_at": "2027-01-01T20:00:31.336158+00:00",
       "baseline": false,
       "appeared_between": [
-        "2027-01-01T02:51:22.759998+00:00",
-        "2027-01-01T11:24:32.077774+00:00"
+        "2027-01-01T11:24:31.713999+00:00",
+        "2027-01-01T20:00:31.336158+00:00"
       ],
       "nominal_publication_delay_bounds_seconds": [
         0,
-        4172.077774
+        6331.336158
       ],
-      "last_seen_at": "2027-01-01T11:24:32.077774+00:00"
+      "last_seen_at": "2027-01-01T20:00:31.336158+00:00"
     },
     {
-      "url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2027/01/01/CAMHDA301-20270101T100000.mp4",
-      "recorded_at": "2027-01-01T10:00:00+00:00",
-      "first_seen_at": "2027-01-01T11:24:32.077774+00:00",
+      "url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2027/01/01/CAMHDA301-20270101T180000.mp4",
+      "recorded_at": "2027-01-01T18:00:00+00:00",
+      "first_seen_at": "2027-01-01T20:00:31.336158+00:00",
       "baseline": false,
       "appeared_between": [
-        "2027-01-01T02:51:22.759998+00:00",
-        "2027-01-01T11:24:32.077774+00:00"
+        "2027-01-01T11:24:31.713999+00:00",
+        "2027-01-01T20:00:31.336158+00:00"
       ],
       "nominal_publication_delay_bounds_seconds": [
         0,
-        5072.077774
+        7231.336158
       ],
-      "last_seen_at": "2027-01-01T11:24:32.077774+00:00"
+      "last_seen_at": "2027-01-01T20:00:31.336158+00:00"
     },
     {
-      "url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2027/01/01/CAMHDA301-20270101T094500.mp4",
-      "recorded_at": "2027-01-01T09:45:00+00:00",
-      "first_seen_at": "2027-01-01T11:24:32.077774+00:00",
+      "url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2027/01/01/CAMHDA301-20270101T174500.mp4",
+      "recorded_at": "2027-01-01T17:45:00+00:00",
+      "first_seen_at": "2027-01-01T20:00:31.336158+00:00",
       "baseline": false,
       "appeared_between": [
-        "2027-01-01T02:51:22.759998+00:00",
-        "2027-01-01T11:24:32.077774+00:00"
+        "2027-01-01T11:24:31.713999+00:00",
+        "2027-01-01T20:00:31.336158+00:00"
       ],
       "nominal_publication_delay_bounds_seconds": [
         0,
-        5972.077774
+        8131.336158
       ],
-      "last_seen_at": "2027-01-01T11:24:32.077774+00:00"
+      "last_seen_at": "2027-01-01T20:00:31.336158+00:00"
     },
     {
-      "url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2027/01/01/CAMHDA301-20270101T093000.mp4",
-      "recorded_at": "2027-01-01T09:30:00+00:00",
-      "first_seen_at": "2027-01-01T11:24:32.077774+00:00",
+      "url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2027/01/01/CAMHDA301-20270101T173000.mp4",
+      "recorded_at": "2027-01-01T17:30:00+00:00",
+      "first_seen_at": "2027-01-01T20:00:31.336158+00:00",
       "baseline": false,
       "appeared_between": [
-        "2027-01-01T02:51:22.759998+00:00",
-        "2027-01-01T11:24:32.077774+00:00"
+        "2027-01-01T11:24:31.713999+00:00",
+        "2027-01-01T20:00:31.336158+00:00"
       ],
       "nominal_publication_delay_bounds_seconds": [
         0,
-        6872.077774
+        9031.336158
       ],
-      "last_seen_at": "2027-01-01T11:24:32.077774+00:00"
+      "last_seen_at": "2027-01-01T20:00:31.336158+00:00"
     },
     {
-      "url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2027/01/01/CAMHDA301-20270101T091500.mp4",
-      "recorded_at": "2027-01-01T09:15:00+00:00",
-      "first_seen_at": "2027-01-01T11:24:32.077774+00:00",
+      "url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2027/01/01/CAMHDA301-20270101T171500.mp4",
+      "recorded_at": "2027-01-01T17:15:00+00:00",
+      "first_seen_at": "2027-01-01T20:00:31.336158+00:00",
       "baseline": false,
       "appeared_between": [
-        "2027-01-01T02:51:22.759998+00:00",
-        "2027-01-01T11:24:32.077774+00:00"
+        "2027-01-01T11:24:31.713999+00:00",
+        "2027-01-01T20:00:31.336158+00:00"
       ],
       "nominal_publication_delay_bounds_seconds": [
         0,
-        7772.077774
+        9931.336158
       ],
-      "last_seen_at": "2027-01-01T11:24:32.077774+00:00"
+      "last_seen_at": "2027-01-01T20:00:31.336158+00:00"
     },
     {
-      "url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2027/01/01/CAMHDA301-20270101T090000.mp4",
-      "recorded_at": "2027-01-01T09:00:00+00:00",
-      "first_seen_at": "2027-01-01T11:24:32.077774+00:00",
+      "url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2027/01/01/CAMHDA301-20270101T170000.mp4",
+      "recorded_at": "2027-01-01T17:00:00+00:00",
+      "first_seen_at": "2027-01-01T20:00:31.336158+00:00",
       "baseline": false,
       "appeared_between": [
-        "2027-01-01T02:51:22.759998+00:00",
-        "2027-01-01T11:24:32.077774+00:00"
+        "2027-01-01T11:24:31.713999+00:00",
+        "2027-01-01T20:00:31.336158+00:00"
       ],
       "nominal_publication_delay_bounds_seconds": [
         0,
-        8672.077774
+        10831.336158
       ],
-      "last_seen_at": "2027-01-01T11:24:32.077774+00:00"
+      "last_seen_at": "2027-01-01T20:00:31.336158+00:00"
     },
     {
-      "url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2027/01/01/CAMHDA301-20270101T084500.mp4",
-      "recorded_at": "2027-01-01T08:45:00+00:00",
-      "first_seen_at": "2027-01-01T11:24:32.077774+00:00",
+      "url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2027/01/01/CAMHDA301-20270101T164500.mp4",
+      "recorded_at": "2027-01-01T16:45:00+00:00",
+      "first_seen_at": "2027-01-01T20:00:31.336158+00:00",
       "baseline": false,
       "appeared_between": [
-        "2027-01-01T02:51:22.759998+00:00",
-        "2027-01-01T11:24:32.077774+00:00"
+        "2027-01-01T11:24:31.713999+00:00",
+        "2027-01-01T20:00:31.336158+00:00"
       ],
       "nominal_publication_delay_bounds_seconds": [
         0,
-        9572.077774
+        11731.336158
       ],
-      "last_seen_at": "2027-01-01T11:24:32.077774+00:00"
+      "last_seen_at": "2027-01-01T20:00:31.336158+00:00"
     },
     {
-      "url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2027/01/01/CAMHDA301-20270101T083000.mp4",
-      "recorded_at": "2027-01-01T08:30:00+00:00",
-      "first_seen_at": "2027-01-01T11:24:32.077774+00:00",
+      "url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2027/01/01/CAMHDA301-20270101T163000.mp4",
+      "recorded_at": "2027-01-01T16:30:00+00:00",
+      "first_seen_at": "2027-01-01T20:00:31.336158+00:00",
       "baseline": false,
       "appeared_between": [
-        "2027-01-01T02:51:22.759998+00:00",
-        "2027-01-01T11:24:32.077774+00:00"
+        "2027-01-01T11:24:31.713999+00:00",
+        "2027-01-01T20:00:31.336158+00:00"
       ],
       "nominal_publication_delay_bounds_seconds": [
         0,
-        10472.077774
+        12631.336158
       ],
-      "last_seen_at": "2027-01-01T11:24:32.077774+00:00"
+      "last_seen_at": "2027-01-01T20:00:31.336158+00:00"
     },
     {
-      "url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2027/01/01/CAMHDA301-20270101T081500.mp4",
-      "recorded_at": "2027-01-01T08:15:00+00:00",
-      "first_seen_at": "2027-01-01T11:24:32.077774+00:00",
+      "url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2027/01/01/CAMHDA301-20270101T161500.mp4",
+      "recorded_at": "2027-01-01T16:15:00+00:00",
+      "first_seen_at": "2027-01-01T20:00:31.336158+00:00",
       "baseline": false,
       "appeared_between": [
-        "2027-01-01T02:51:22.759998+00:00",
-        "2027-01-01T11:24:32.077774+00:00"
+        "2027-01-01T11:24:31.713999+00:00",
+        "2027-01-01T20:00:31.336158+00:00"
       ],
       "nominal_publication_delay_bounds_seconds": [
         0,
-        11372.077774
+        13531.336158
       ],
-      "last_seen_at": "2027-01-01T11:24:32.077774+00:00"
+      "last_seen_at": "2027-01-01T20:00:31.336158+00:00"
     },
     {
-      "url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2027/01/01/CAMHDA301-20270101T080000.mp4",
-      "recorded_at": "2027-01-01T08:00:00+00:00",
-      "first_seen_at": "2027-01-01T11:24:32.077774+00:00",
+      "url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2027/01/01/CAMHDA301-20270101T160000.mp4",
+      "recorded_at": "2027-01-01T16:00:00+00:00",
+      "first_seen_at": "2027-01-01T20:00:31.336158+00:00",
       "baseline": false,
       "appeared_between": [
-        "2027-01-01T02:51:22.759998+00:00",
-        "2027-01-01T11:24:32.077774+00:00"
+        "2027-01-01T11:24:31.713999+00:00",
+        "2027-01-01T20:00:31.336158+00:00"
       ],
       "nominal_publication_delay_bounds_seconds": [
         0,
-        12272.077774
+        14431.336158
       ],
-      "last_seen_at": "2027-01-01T11:24:32.077774+00:00"
+      "last_seen_at": "2027-01-01T20:00:31.336158+00:00"
     },
     {
-      "url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2027/01/01/CAMHDA301-20270101T074500.mp4",
-      "recorded_at": "2027-01-01T07:45:00+00:00",
-      "first_seen_at": "2027-01-01T11:24:32.077774+00:00",
+      "url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2027/01/01/CAMHDA301-20270101T154500.mp4",
+      "recorded_at": "2027-01-01T15:45:00+00:00",
+      "first_seen_at": "2027-01-01T20:00:31.336158+00:00",
       "baseline": false,
       "appeared_between": [
-        "2027-01-01T02:51:22.759998+00:00",
-        "2027-01-01T11:24:32.077774+00:00"
+        "2027-01-01T11:24:31.713999+00:00",
+        "2027-01-01T20:00:31.336158+00:00"
       ],
       "nominal_publication_delay_bounds_seconds": [
         0,
-        13172.077774
+        15331.336158
       ],
-      "last_seen_at": "2027-01-01T11:24:32.077774+00:00"
+      "last_seen_at": "2027-01-01T20:00:31.336158+00:00"
     },
     {
-      "url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2027/01/01/CAMHDA301-20270101T073000.mp4",
-      "recorded_at": "2027-01-01T07:30:00+00:00",
-      "first_seen_at": "2027-01-01T11:24:32.077774+00:00",
+      "url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2027/01/01/CAMHDA301-20270101T153000.mp4",
+      "recorded_at": "2027-01-01T15:30:00+00:00",
+      "first_seen_at": "2027-01-01T20:00:31.336158+00:00",
       "baseline": false,
       "appeared_between": [
-        "2027-01-01T02:51:22.759998+00:00",
-        "2027-01-01T11:24:32.077774+00:00"
+        "2027-01-01T11:24:31.713999+00:00",
+        "2027-01-01T20:00:31.336158+00:00"
       ],
       "nominal_publication_delay_bounds_seconds": [
         0,
-        14072.077774
+        16231.336158
       ],
-      "last_seen_at": "2027-01-01T11:24:32.077774+00:00"
+      "last_seen_at": "2027-01-01T20:00:31.336158+00:00"
     },
     {
-      "url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2027/01/01/CAMHDA301-20270101T071500.mp4",
-      "recorded_at": "2027-01-01T07:15:00+00:00",
-      "first_seen_at": "2027-01-01T11:24:32.077774+00:00",
+      "url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2027/01/01/CAMHDA301-20270101T151500.mp4",
+      "recorded_at": "2027-01-01T15:15:00+00:00",
+      "first_seen_at": "2027-01-01T20:00:31.336158+00:00",
       "baseline": false,
       "appeared_between": [
-        "2027-01-01T02:51:22.759998+00:00",
-        "2027-01-01T11:24:32.077774+00:00"
+        "2027-01-01T11:24:31.713999+00:00",
+        "2027-01-01T20:00:31.336158+00:00"
       ],
       "nominal_publication_delay_bounds_seconds": [
         0,
-        14972.077774
+        17131.336158
       ],
-      "last_seen_at": "2027-01-01T11:24:32.077774+00:00"
+      "last_seen_at": "2027-01-01T20:00:31.336158+00:00"
     },
     {
-      "url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2027/01/01/CAMHDA301-20270101T070000.mp4",
-      "recorded_at": "2027-01-01T07:00:00+00:00",
-      "first_seen_at": "2027-01-01T11:24:32.077774+00:00",
+      "url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2027/01/01/CAMHDA301-20270101T150000.mp4",
+      "recorded_at": "2027-01-01T15:00:00+00:00",
+      "first_seen_at": "2027-01-01T20:00:31.336158+00:00",
       "baseline": false,
       "appeared_between": [
-        "2027-01-01T02:51:22.759998+00:00",
-        "2027-01-01T11:24:32.077774+00:00"
+        "2027-01-01T11:24:31.713999+00:00",
+        "2027-01-01T20:00:31.336158+00:00"
       ],
       "nominal_publication_delay_bounds_seconds": [
         0,
-        15872.077774
+        18031.336158
       ],
-      "last_seen_at": "2027-01-01T11:24:32.077774+00:00"
+      "last_seen_at": "2027-01-01T20:00:31.336158+00:00"
     },
     {
-      "url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2027/01/01/CAMHDA301-20270101T064500.mp4",
-      "recorded_at": "2027-01-01T06:45:00+00:00",
-      "first_seen_at": "2027-01-01T11:24:32.077774+00:00",
+      "url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2027/01/01/CAMHDA301-20270101T144500.mp4",
+      "recorded_at": "2027-01-01T14:45:00+00:00",
+      "first_seen_at": "2027-01-01T20:00:31.336158+00:00",
       "baseline": false,
       "appeared_between": [
-        "2027-01-01T02:51:22.759998+00:00",
-        "2027-01-01T11:24:32.077774+00:00"
+        "2027-01-01T11:24:31.713999+00:00",
+        "2027-01-01T20:00:31.336158+00:00"
       ],
       "nominal_publication_delay_bounds_seconds": [
         0,
-        16772.077774
+        18931.336158
       ],
-      "last_seen_at": "2027-01-01T11:24:32.077774+00:00"
+      "last_seen_at": "2027-01-01T20:00:31.336158+00:00"
     },
     {
-      "url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2027/01/01/CAMHDA301-20270101T063000.mp4",
-      "recorded_at": "2027-01-01T06:30:00+00:00",
-      "first_seen_at": "2027-01-01T11:24:32.077774+00:00",
+      "url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2027/01/01/CAMHDA301-20270101T143000.mp4",
+      "recorded_at": "2027-01-01T14:30:00+00:00",
+      "first_seen_at": "2027-01-01T20:00:31.336158+00:00",
       "baseline": false,
       "appeared_between": [
-        "2027-01-01T02:51:22.759998+00:00",
-        "2027-01-01T11:24:32.077774+00:00"
+        "2027-01-01T11:24:31.713999+00:00",
+        "2027-01-01T20:00:31.336158+00:00"
       ],
       "nominal_publication_delay_bounds_seconds": [
         0,
-        17672.077774
+        19831.336158
       ],
-      "last_seen_at": "2027-01-01T11:24:32.077774+00:00"
+      "last_seen_at": "2027-01-01T20:00:31.336158+00:00"
     },
     {
-      "url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2027/01/01/CAMHDA301-20270101T061500.mp4",
-      "recorded_at": "2027-01-01T06:15:00+00:00",
-      "first_seen_at": "2027-01-01T11:24:32.077774+00:00",
+      "url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2027/01/01/CAMHDA301-20270101T141500.mp4",
+      "recorded_at": "2027-01-01T14:15:00+00:00",
+      "first_seen_at": "2027-01-01T20:00:31.336158+00:00",
       "baseline": false,
       "appeared_between": [
-        "2027-01-01T02:51:22.759998+00:00",
-        "2027-01-01T11:24:32.077774+00:00"
+        "2027-01-01T11:24:31.713999+00:00",
+        "2027-01-01T20:00:31.336158+00:00"
       ],
       "nominal_publication_delay_bounds_seconds": [
         0,
-        18572.077774
+        20731.336158
       ],
-      "last_seen_at": "2027-01-01T11:24:32.077774+00:00"
+      "last_seen_at": "2027-01-01T20:00:31.336158+00:00"
     },
     {
-      "url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2027/01/01/CAMHDA301-20270101T060000.mp4",
-      "recorded_at": "2027-01-01T06:00:00+00:00",
-      "first_seen_at": "2027-01-01T11:24:32.077774+00:00",
+      "url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2027/01/01/CAMHDA301-20270101T140000.mp4",
+      "recorded_at": "2027-01-01T14:00:00+00:00",
+      "first_seen_at": "2027-01-01T20:00:31.336158+00:00",
       "baseline": false,
       "appeared_between": [
-        "2027-01-01T02:51:22.759998+00:00",
-        "2027-01-01T11:24:32.077774+00:00"
+        "2027-01-01T11:24:31.713999+00:00",
+        "2027-01-01T20:00:31.336158+00:00"
       ],
       "nominal_publication_delay_bounds_seconds": [
         0,
-        19472.077774
+        21631.336158
       ],
-      "last_seen_at": "2027-01-01T11:24:32.077774+00:00"
+      "last_seen_at": "2027-01-01T20:00:31.336158+00:00"
     },
     {
-      "url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2027/01/01/CAMHDA301-20270101T054500.mp4",
-      "recorded_at": "2027-01-01T05:45:00+00:00",
-      "first_seen_at": "2027-01-01T11:24:32.077774+00:00",
+      "url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2027/01/01/CAMHDA301-20270101T134500.mp4",
+      "recorded_at": "2027-01-01T13:45:00+00:00",
+      "first_seen_at": "2027-01-01T20:00:31.336158+00:00",
       "baseline": false,
       "appeared_between": [
-        "2027-01-01T02:51:22.759998+00:00",
-        "2027-01-01T11:24:32.077774+00:00"
+        "2027-01-01T11:24:31.713999+00:00",
+        "2027-01-01T20:00:31.336158+00:00"
       ],
       "nominal_publication_delay_bounds_seconds": [
         0,
-        20372.077774
+        22531.336158
       ],
-      "last_seen_at": "2027-01-01T11:24:32.077774+00:00"
+      "last_seen_at": "2027-01-01T20:00:31.336158+00:00"
     },
     {
-      "url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2027/01/01/CAMHDA301-20270101T053000.mp4",
-      "recorded_at": "2027-01-01T05:30:00+00:00",
-      "first_seen_at": "2027-01-01T11:24:32.077774+00:00",
+      "url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2027/01/01/CAMHDA301-20270101T133000.mp4",
+      "recorded_at": "2027-01-01T13:30:00+00:00",
+      "first_seen_at": "2027-01-01T20:00:31.336158+00:00",
       "baseline": false,
       "appeared_between": [
-        "2027-01-01T02:51:22.759998+00:00",
-        "2027-01-01T11:24:32.077774+00:00"
+        "2027-01-01T11:24:31.713999+00:00",
+        "2027-01-01T20:00:31.336158+00:00"
       ],
       "nominal_publication_delay_bounds_seconds": [
         0,
-        21272.077774
+        23431.336158
       ],
-      "last_seen_at": "2027-01-01T11:24:32.077774+00:00"
+      "last_seen_at": "2027-01-01T20:00:31.336158+00:00"
     },
     {
-      "url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2027/01/01/CAMHDA301-20270101T051500.mp4",
-      "recorded_at": "2027-01-01T05:15:00+00:00",
-      "first_seen_at": "2027-01-01T11:24:32.077774+00:00",
+      "url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2027/01/01/CAMHDA301-20270101T131500.mp4",
+      "recorded_at": "2027-01-01T13:15:00+00:00",
+      "first_seen_at": "2027-01-01T20:00:31.336158+00:00",
       "baseline": false,
       "appeared_between": [
-        "2027-01-01T02:51:22.759998+00:00",
-        "2027-01-01T11:24:32.077774+00:00"
+        "2027-01-01T11:24:31.713999+00:00",
+        "2027-01-01T20:00:31.336158+00:00"
       ],
       "nominal_publication_delay_bounds_seconds": [
         0,
-        22172.077774
+        24331.336158
       ],
-      "last_seen_at": "2027-01-01T11:24:32.077774+00:00"
+      "last_seen_at": "2027-01-01T20:00:31.336158+00:00"
     },
     {
-      "url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2027/01/01/CAMHDA301-20270101T050000.mp4",
-      "recorded_at": "2027-01-01T05:00:00+00:00",
-      "first_seen_at": "2027-01-01T11:24:32.077774+00:00",
+      "url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2027/01/01/CAMHDA301-20270101T130000.mp4",
+      "recorded_at": "2027-01-01T13:00:00+00:00",
+      "first_seen_at": "2027-01-01T20:00:31.336158+00:00",
       "baseline": false,
       "appeared_between": [
-        "2027-01-01T02:51:22.759998+00:00",
-        "2027-01-01T11:24:32.077774+00:00"
+        "2027-01-01T11:24:31.713999+00:00",
+        "2027-01-01T20:00:31.336158+00:00"
       ],
       "nominal_publication_delay_bounds_seconds": [
         0,
-        23072.077774
+        25231.336158
       ],
-      "last_seen_at": "2027-01-01T11:24:32.077774+00:00"
+      "last_seen_at": "2027-01-01T20:00:31.336158+00:00"
     },
     {
-      "url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2027/01/01/CAMHDA301-20270101T044500.mp4",
-      "recorded_at": "2027-01-01T04:45:00+00:00",
-      "first_seen_at": "2027-01-01T11:24:32.077774+00:00",
+      "url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2027/01/01/CAMHDA301-20270101T124500.mp4",
+      "recorded_at": "2027-01-01T12:45:00+00:00",
+      "first_seen_at": "2027-01-01T20:00:31.336158+00:00",
       "baseline": false,
       "appeared_between": [
-        "2027-01-01T02:51:22.759998+00:00",
-        "2027-01-01T11:24:32.077774+00:00"
+        "2027-01-01T11:24:31.713999+00:00",
+        "2027-01-01T20:00:31.336158+00:00"
       ],
       "nominal_publication_delay_bounds_seconds": [
         0,
-        23972.077774
+        26131.336158
       ],
-      "last_seen_at": "2027-01-01T11:24:32.077774+00:00"
+      "last_seen_at": "2027-01-01T20:00:31.336158+00:00"
     },
     {
-      "url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2027/01/01/CAMHDA301-20270101T043000.mp4",
-      "recorded_at": "2027-01-01T04:30:00+00:00",
-      "first_seen_at": "2027-01-01T11:24:32.077774+00:00",
+      "url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2027/01/01/CAMHDA301-20270101T123000.mp4",
+      "recorded_at": "2027-01-01T12:30:00+00:00",
+      "first_seen_at": "2027-01-01T20:00:31.336158+00:00",
       "baseline": false,
       "appeared_between": [
-        "2027-01-01T02:51:22.759998+00:00",
-        "2027-01-01T11:24:32.077774+00:00"
+        "2027-01-01T11:24:31.713999+00:00",
+        "2027-01-01T20:00:31.336158+00:00"
       ],
       "nominal_publication_delay_bounds_seconds": [
         0,
-        24872.077774
+        27031.336158
       ],
-      "last_seen_at": "2027-01-01T11:24:32.077774+00:00"
+      "last_seen_at": "2027-01-01T20:00:31.336158+00:00"
     },
     {
-      "url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2027/01/01/CAMHDA301-20270101T041500.mp4",
-      "recorded_at": "2027-01-01T04:15:00+00:00",
-      "first_seen_at": "2027-01-01T11:24:32.077774+00:00",
+      "url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2027/01/01/CAMHDA301-20270101T121500.mp4",
+      "recorded_at": "2027-01-01T12:15:00+00:00",
+      "first_seen_at": "2027-01-01T20:00:31.336158+00:00",
       "baseline": false,
       "appeared_between": [
-        "2027-01-01T02:51:22.759998+00:00",
-        "2027-01-01T11:24:32.077774+00:00"
+        "2027-01-01T11:24:31.713999+00:00",
+        "2027-01-01T20:00:31.336158+00:00"
       ],
       "nominal_publication_delay_bounds_seconds": [
         0,
-        25772.077774
+        27931.336158
       ],
-      "last_seen_at": "2027-01-01T11:24:32.077774+00:00"
+      "last_seen_at": "2027-01-01T20:00:31.336158+00:00"
     },
     {
-      "url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2027/01/01/CAMHDA301-20270101T040000.mp4",
-      "recorded_at": "2027-01-01T04:00:00+00:00",
-      "first_seen_at": "2027-01-01T11:24:32.077774+00:00",
+      "url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2027/01/01/CAMHDA301-20270101T120000.mp4",
+      "recorded_at": "2027-01-01T12:00:00+00:00",
+      "first_seen_at": "2027-01-01T20:00:31.336158+00:00",
       "baseline": false,
       "appeared_between": [
-        "2027-01-01T02:51:22.759998+00:00",
-        "2027-01-01T11:24:32.077774+00:00"
+        "2027-01-01T11:24:31.713999+00:00",
+        "2027-01-01T20:00:31.336158+00:00"
       ],
       "nominal_publication_delay_bounds_seconds": [
         0,
-        26672.077774
+        28831.336158
       ],
-      "last_seen_at": "2027-01-01T11:24:32.077774+00:00"
+      "last_seen_at": "2027-01-01T20:00:31.336158+00:00"
     },
     {
-      "url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2027/01/01/CAMHDA301-20270101T034500.mp4",
-      "recorded_at": "2027-01-01T03:45:00+00:00",
-      "first_seen_at": "2027-01-01T11:24:32.077774+00:00",
+      "url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2027/01/01/CAMHDA301-20270101T114500.mp4",
+      "recorded_at": "2027-01-01T11:45:00+00:00",
+      "first_seen_at": "2027-01-01T20:00:31.336158+00:00",
       "baseline": false,
       "appeared_between": [
-        "2027-01-01T02:51:22.759998+00:00",
-        "2027-01-01T11:24:32.077774+00:00"
+        "2027-01-01T11:24:31.713999+00:00",
+        "2027-01-01T20:00:31.336158+00:00"
       ],
       "nominal_publication_delay_bounds_seconds": [
         0,
-        27572.077774
+        29731.336158
       ],
-      "last_seen_at": "2027-01-01T11:24:32.077774+00:00"
+      "last_seen_at": "2027-01-01T20:00:31.336158+00:00"
     },
     {
-      "url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2027/01/01/CAMHDA301-20270101T033000.mp4",
-      "recorded_at": "2027-01-01T03:30:00+00:00",
-      "first_seen_at": "2027-01-01T11:24:32.077774+00:00",
+      "url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2027/01/01/CAMHDA301-20270101T113000.mp4",
+      "recorded_at": "2027-01-01T11:30:00+00:00",
+      "first_seen_at": "2027-01-01T20:00:31.336158+00:00",
       "baseline": false,
       "appeared_between": [
-        "2027-01-01T02:51:22.759998+00:00",
-        "2027-01-01T11:24:32.077774+00:00"
+        "2027-01-01T11:24:31.713999+00:00",
+        "2027-01-01T20:00:31.336158+00:00"
       ],
       "nominal_publication_delay_bounds_seconds": [
         0,
-        28472.077774
+        30631.336158
       ],
-      "last_seen_at": "2027-01-01T11:24:32.077774+00:00"
+      "last_seen_at": "2027-01-01T20:00:31.336158+00:00"
     },
     {
-      "url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2027/01/01/CAMHDA301-20270101T031500.mp4",
-      "recorded_at": "2027-01-01T03:15:00+00:00",
-      "first_seen_at": "2027-01-01T11:24:32.077774+00:00",
+      "url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2027/01/01/CAMHDA301-20270101T111500.mp4",
+      "recorded_at": "2027-01-01T11:15:00+00:00",
+      "first_seen_at": "2027-01-01T20:00:31.336158+00:00",
       "baseline": false,
       "appeared_between": [
-        "2027-01-01T02:51:22.759998+00:00",
-        "2027-01-01T11:24:32.077774+00:00"
+        "2027-01-01T11:24:31.713999+00:00",
+        "2027-01-01T20:00:31.336158+00:00"
       ],
       "nominal_publication_delay_bounds_seconds": [
-        0,
-        29372.077774
+        571.713999,
+        31531.336158
       ],
-      "last_seen_at": "2027-01-01T11:24:32.077774+00:00"
+      "last_seen_at": "2027-01-01T20:00:31.336158+00:00"
     },
     {
-      "url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2027/01/01/CAMHDA301-20270101T030000.mp4",
-      "recorded_at": "2027-01-01T03:00:00+00:00",
-      "first_seen_at": "2027-01-01T11:24:32.077774+00:00",
+      "url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2027/01/01/CAMHDA301-20270101T110000.mp4",
+      "recorded_at": "2027-01-01T11:00:00+00:00",
+      "first_seen_at": "2027-01-01T20:00:31.336158+00:00",
       "baseline": false,
       "appeared_between": [
-        "2027-01-01T02:51:22.759998+00:00",
-        "2027-01-01T11:24:32.077774+00:00"
+        "2027-01-01T11:24:31.713999+00:00",
+        "2027-01-01T20:00:31.336158+00:00"
       ],
       "nominal_publication_delay_bounds_seconds": [
-        0,
-        30272.077774
+        1471.713999,
+        32431.336158
       ],
-      "last_seen_at": "2027-01-01T11:24:32.077774+00:00"
+      "last_seen_at": "2027-01-01T20:00:31.336158+00:00"
     },
     {
-      "url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2027/01/01/CAMHDA301-20270101T024500.mp4",
-      "recorded_at": "2027-01-01T02:45:00+00:00",
-      "first_seen_at": "2027-01-01T11:24:32.077774+00:00",
+      "url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2027/01/01/CAMHDA301-20270101T104500.mp4",
+      "recorded_at": "2027-01-01T10:45:00+00:00",
+      "first_seen_at": "2027-01-01T20:00:31.336158+00:00",
       "baseline": false,
       "appeared_between": [
-        "2027-01-01T02:51:22.759998+00:00",
-        "2027-01-01T11:24:32.077774+00:00"
+        "2027-01-01T11:24:31.713999+00:00",
+        "2027-01-01T20:00:31.336158+00:00"
       ],
       "nominal_publication_delay_bounds_seconds": [
-        382.759998,
-        31172.077774
+        2371.713999,
+        33331.336158
       ],
-      "last_seen_at": "2027-01-01T11:24:32.077774+00:00"
+      "last_seen_at": "2027-01-01T20:00:31.336158+00:00"
     },
     {
-      "url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2027/01/01/CAMHDA301-20270101T023000.mp4",
-      "recorded_at": "2027-01-01T02:30:00+00:00",
-      "first_seen_at": "2027-01-01T11:24:32.077774+00:00",
+      "url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2027/01/01/CAMHDA301-20270101T103000.mp4",
+      "recorded_at": "2027-01-01T10:30:00+00:00",
+      "first_seen_at": "2027-01-01T20:00:31.336158+00:00",
       "baseline": false,
       "appeared_between": [
-        "2027-01-01T02:51:22.759998+00:00",
-        "2027-01-01T11:24:32.077774+00:00"
+        "2027-01-01T11:24:31.713999+00:00",
+        "2027-01-01T20:00:31.336158+00:00"
       ],
       "nominal_publication_delay_bounds_seconds": [
-        1282.759998,
-        32072.077774
+        3271.713999,
+        34231.336158
       ],
-      "last_seen_at": "2027-01-01T11:24:32.077774+00:00"
-    },
-    {
-      "url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2027/01/01/CAMHDA301-20270101T021500.mp4",
-      "recorded_at": "2027-01-01T02:15:00+00:00",
-      "first_seen_at": "2027-01-01T11:24:32.077774+00:00",
-      "baseline": false,
-      "appeared_between": [
-        "2027-01-01T02:51:22.759998+00:00",
-        "2027-01-01T11:24:32.077774+00:00"
-      ],
-      "nominal_publication_delay_bounds_seconds": [
-        2182.759998,
-        32972.077774
-      ],
-      "last_seen_at": "2027-01-01T11:24:32.077774+00:00"
-    },
-    {
-      "url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2027/01/01/CAMHDA301-20270101T020000.mp4",
-      "recorded_at": "2027-01-01T02:00:00+00:00",
-      "first_seen_at": "2027-01-01T11:24:32.077774+00:00",
-      "baseline": false,
-      "appeared_between": [
-        "2027-01-01T02:51:22.759998+00:00",
-        "2027-01-01T11:24:32.077774+00:00"
-      ],
-      "nominal_publication_delay_bounds_seconds": [
-        3082.759998,
-        33872.077774
-      ],
-      "last_seen_at": "2027-01-01T11:24:32.077774+00:00"
-    },
-    {
-      "url": "https://rawdata.oceanobservatories.org/files/RS03ASHS/PN03B/CAMHDA301/2027/01/01/CAMHDA301-20270101T014500.mp4",
-      "recorded_at": "2027-01-01T01:45:00+00:00",
-      "first_seen_at": "2027-01-01T11:24:32.077774+00:00",
-      "baseline": false,
-      "appeared_between": [
-        "2027-01-01T02:51:22.759998+00:00",
-        "2027-01-01T11:24:32.077774+00:00"
-      ],
-      "nominal_publication_delay_bounds_seconds": [
-        3982.759998,
-        34772.077774
-      ],
-      "last_seen_at": "2027-01-01T11:24:32.077774+00:00"
+      "last_seen_at": "2027-01-01T20:00:31.336158+00:00"
     }
   ],
   "publication_delay_note": "Baseline files have unknown publication time. Delay bounds require prior successful coverage of that date; filename timezone remains an assumption.",
   "environment": "github_actions",
   "tested_commit": "c67be3ac95f988e627d47d6d8454c14105907377",
-  "run_url": "https://github.com/nikokoren/abyss/actions/runs/53131615448",
+  "run_url": "https://github.com/nikokoren/abyss/actions/runs/53191723242",
   "imagery_published": false,
   "rights_status": "not_assessed"
 }
